@@ -13,8 +13,7 @@ from zoneinfo import ZoneInfo
 # Configurações do robô
 # ---------------------------------------------------------------
 ENDERECOS = [
-    "https://api.queridodiario.ok.org.br/gazettes",
-    "https://queridodiario.ok.org.br/api/gazettes",
+    "https://api.queridodiario.org.br/gazettes",
 ]
 ARQUIVO = Path(__file__).parent / "dados" / "pistas.json"
 FUSO = ZoneInfo("America/Sao_Paulo")
@@ -60,7 +59,7 @@ def contem(texto, termos):
 
 
 def consultar(parametros):
-    """Pergunta à API. Tenta os dois endereços, até 3 vezes."""
+    """Pergunta à API, com até 3 tentativas."""
     erro = None
     for tentativa in range(3):
         for endereco in ENDERECOS:
