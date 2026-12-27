@@ -1,7 +1,25 @@
 {
-"atualizado_em": "2026-12-26T13:27:55",
+"atualizado_em": "2026-12-27T13:58:59",
 "falhas": 3,
 "pistas": [
+{
+"tipo": "Emergência",
+"cidade": "Águas de São Pedro",
+"uf": "SP",
+"data": "2026-12-26",
+"setores": [],
+"trecho": "...................................................................................................................... Prefeitura do Município da Estância Hidromineral de Águas de São Pedro GABINETE DO PREFEITO DECRETO Nº 6874, DE 26 DE DEZEMBRO DE 2026. 1 Praça Prefeito Geraldo Azevedo, 115, Centro - CEP 13.528-007 Águas de São Pedro/SP - Telefone: (19) 3482-7100 http://www.aguasdesaopedro.sp.gov.br Declara Situação de Emergência no Município da Estância Hidromineral de Águas de São Pedro em razão de áreas afetadas por Vendaval-(COBRADE 1.3.2.1.5), suspende restrições orçamentárias e financeiras para ações de resposta e dá outras providências. O PREFEITO MUNICIPAL DA ESTÂNCIA HIDROMINERAL DE ÁGUAS DE SÃO PEDRO, Estado de São Paulo, no uso das atribuições legais que lhe são conferidas pela Lei Orgânica do Município, e em conformidade com o disposto na",
+"link": "https://data.queridodiario.ok.org.br/3500600/2026-12-26/ff94334c999b9cba7a42d026e093d34c946253b8.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Águas de São Pedro",
+"uf": "SP",
+"data": "2026-12-26",
+"setores": [],
+"trecho": "contenção e contingenciamento de despesas inviabilizaria a atuação imediata de socorro, assistência e reabilitação dos cenários afetados; Considerando o disposto no Decreto Municipal nº 6.577, de 23 de dezembro de 2025, que institui o Plano Municipal de Contingência de Proteção e Defesa Civil, cujo Anexo Único foi atualizado pelo Decreto Municipal nº 6.871, de 23 de dezembro de 2026; D E C R E T A: Art. 1º Fica declarada Situação de Emergência nas áreas do Município da Estância Hidromineral de Águas de São Pedro afetadas pelo desastre natural classificado como Vendaval (COBRADE 1.3.2.1.5), conforme informações preliminares constantes do Formulário de Informações do Desastre (FIDE) e parecer técnico da Coordenadoria Municipal de Proteção e Defesa Civil. Parágrafo único. Os efeitos desta declaração retroagem às 20h00 do dia 25 de dezembro de 2026, data e horário do",
+"link": "https://data.queridodiario.ok.org.br/3500600/2026-12-26/ff94334c999b9cba7a42d026e093d34c946253b8.pdf"
+},
 {
 "tipo": "Compra em planejamento",
 "cidade": "Araças",
@@ -84,6 +102,48 @@
 ],
 "trecho": "___________ Secretaria Municipal de Saúde Instrução Normativa Instrução Normativa 14/2026, de 24/12/2026 Estabelece prazos e fluxos para solicitações de compras e contratações no âmbito da Secretaria Municipal da Saúde no exercício de 2027. O SECRETÁRIO MUNICIPAL DA SAÚDE, no uso de suas atribuições e considerando: O planejamento das contratações exigido pela Lei nº 14.133/2021 (art. 18) e a observância do Plano de Contratações Anual do Município; O Decreto Municipal nº 24.814/2026, que fixa em 31/10/2027 o limite para o recebimento de novos processos de contratação (art. 20) e autoriza a SMFPO a editar o calendário de encerramento do exercício (art. 22); O Decreto Municipal nº 23.855/2025 (art. 8º, §§ 4º e 5º), que trata do envio das requisições de compras à SMAT e à JUNCORF, RESOLVE: CAPÍTULO I – DISPOSIÇÕES GERAIS Art. 1º Esta Instrução Normativa estabe",
 "link": "https://data.queridodiario.ok.org.br/4309209/2026-12-24/10b5ac134a7d45f7e2e167a31315e4f785e1cb03.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Nova Serrana",
+"uf": "MG",
+"data": "2026-12-23",
+"setores": [],
+"trecho": "Departamento de Proteção e Defesa Civil (SSP-D01) Finalidade: chefiar a Divisão de Gestão de Operações de Proteção e Defesa Civil. Atribuições: I — dirigir o ciclo de preparação e resposta; II — coordenar as operações em desastres e emergências, exercendo a coordenação municipal no SCO; III — decidir sobre a mobilização de equipes, viaturas, abrigos e ajuda humanitária; IV — acionar o Plano de Contingência; V — propor a decretação de situação de emergência ou estado de calamidade. Vedações: atendimento de campo, vistorias, notificações, doações, almoxarifado e escalas de rotina; executar atividades burocráticas, técnicas ou operacionais, que cabem aos servidores efetivos da unidade (art. 25, I). Edição Nº 2883 - Extra – Ano XII – Quarta-feira, 23 de Dezembro de 2026 Diário Oficial do Município de Nova Serrana - Ano XII - 2883 - Extra - 23/12/2026",
+"link": "https://data.queridodiario.ok.org.br/3145208/2026-12-23/135cc9904aa2887b785c45e5c93385b30f0fc57a.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Belford Roxo",
+"uf": "RJ",
+"data": "2026-12-23",
+"setores": [
+"Assistência social"
+],
+"trecho": "Gestão Administrativa 46.000,00 46.000,0006.122.001 0,00 Policiamento 1.270.000,00 1.270.000,0006.181 0,00 Guarda Municipal 170.000,00 170.000,0006.181.016 0,00 Força Tática Municipal 1.100.000,00 1.100.000,0006.181.061 0,00 Defesa Civil 165.000,00 165.000,0006.182 0,00 Defesa Civil 35.000,00 35.000,0006.182.027 0,00 Prevenção e Preparação para Emergências e Desastres 100.000,00 100.000,0006.182.035 0,00 Resposta e Recuperação em Situação de Emergência e Desastre 30.000,00 30.000,0006.182.036 0,00 Informação e Inteligência 10.250.000,00 10.250.900,0006.183 900,00 Guarda Municipal 10.250.000,00 10.250.900,0006.183.016 900,00 Preservação e Conservação Ambiental 310.000,00 310.000,0006.541 0,00 Guarda Municipal 310.000,00 310.000,0006.541.016 0,00 Assistência Social 21.822.265,00 40.069.065,0008 18.246.800,00 Administração Geral 15.247.350,08 17.632.549,4008.122 2.385.199,32 Gestão",
+"link": "https://data.queridodiario.ok.org.br/3300456/2026-12-23/34fe3151f31e4dc4d00f2aba16473a48899ae7bc.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Belford Roxo",
+"uf": "RJ",
+"data": "2026-12-23",
+"setores": [
+"Educação"
+],
+"trecho": "Programa Defesinha 15.000,00 15.000,00 06.182.035.0.000 Prevenção e Preparação para Emergências e Desastres 100.000,00 100.000,00 06.182.035.2.081 Mapeamento de Áreas Suscetíveis a Inundações e Deslizamentos 40.000,00 40.000,00 06.182.035.2.082 Programa Defesa Civil nas Escolas 30.000,00 30.000,00 06.182.035.2.083 Treinamento de Moradores em Áreas Suscetíveis a Desastres 30.000,00 30.000,00 06.182.036.0.000 Resposta e Recuperação em Situação de Emergência e Desastre 30.000,00 30.000,00 06.182.036.2.084 Operacionalização dos Serviços de Caráter Emergencial 30.000,00 30.000,00 06.183.000.0.000 Informação e Inteligência 10.250.900,00 10.250.900,00 06.183.016.0.000 Guarda Municipal 10.250.900,00 10.250.900,00 06.183.016.2.065 Operacionalização do Centro Integrado de Segurança Pública 10.250.900,00 10.250.900,00 06.541.000.0.000 Preservação e Conservação Ambiental 310.000,00 310.000,00",
+"link": "https://data.queridodiario.ok.org.br/3300456/2026-12-23/34fe3151f31e4dc4d00f2aba16473a48899ae7bc.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Riachão do Dantas",
+"uf": "SE",
+"data": "2026-12-23",
+"setores": [
+"Saúde"
+],
+"trecho": "PROVIDÊNCIAS CORRELATAS. ● LEI DE Nº 291 DE 23 DE DEZEMBRO DE 2026 - \"DENOMINA NOME DO POSTO DE SAÚDE DO POVOADO CAMINHO NOVO DE: JOSÉ RAIMUNDO DE SOUZA \\\"ZÉ DE CAMILO\\\" E DÁ PROVIDÊNCIAS CORRELATAS.\" ● DECRETOS DE Nº 273 a 280 DE 23 DE DEZEMBRO DE 2026. - DECRETOS DE Nº 273 a 280 DE 23 DE DEZEMBRO DE 2026. ● Parecer Técnico de nº 01 - 2026. - Parecer Técnico de nº 01 - 2026. ● DECRETO DE N° 281/2026 DE 23 DE DEZEMBRO DE 2026 - \"DECLARA SITUAÇÃO DE EMERGÊNCIA NO MUNICÍPIO DE RIACHÃO DO DANTAS/SE EM RAZÃO DE SECA - COBRADE 1.4.1.2.0, E DÁ OUTRAS PROVIDÊNCIAS.\" ● VETO Nº 01,02,03 DE 23 DE DEZEMBRO DE 2026 - VETO Nº 01,02,03 DE 23 DE DEZEMBRO DE 2026 avenida Manoel Machado Aragão CEP: 49.320-000 TELEFONE: (79)36431-210 EMAIL: gabinete@riachaododantas.se.gov.br DIÁRIO OFICIAL DO MUNICÍPIO quarta-feira, 23 de dezembro de 2026 2 - Ano I - Nº 1419 PREFEITURA MUNICIPAL DE RIACHÃO DO DANTAS",
+"link": "https://data.queridodiario.ok.org.br/2805802/2026-12-23/2e930ec6221cf16eb346757203777af7ca5f7454.pdf"
 },
 {
 "tipo": "Compra em planejamento",
@@ -255,6 +315,96 @@
 ],
 "trecho": "22 MACAÉ, 23 DE DEZEMBRO DE 2026 • EDIÇÃO 1594 • ANO VII ESTADO DO RIO DE JANEIRO PREFEITURA MUNICIPAL DE MACAÉ SECRETARIA MUNICIPAL DE INFRAESTRUTURA SECRETARIA ADJUNTA DE OBRAS COORDENADORIA ESPECIAL DE CONVÊNIOS SEINFRA AVISO DE INEXIGIBILIDADE DE LICITAÇÃO JUSTIFICATIVA TÉCNICA – DISPENSA DA REALIZAÇÃO DE CHAMAMENTO PÚBLICO DOS RECURSOS ORIUNDOS DE EMENDAS PARLAMENTARES CONSIDERANDO a Emenda Parlamentar Impositiva à Lei Orçamentária Anual com |Programa de Trabalho nº 15.4510097.1.133 |Elemento de Despesa nº 4.4.90.51.99.18.00 Nr 1966, no valor total de R$ 800.000,00 (Oitocentos mil re- ais), especificamente para a SOCIEDADE MUSICAL NOVA AURORA (CNPJ nº 29.700.119/0001-59); CONSIDERANDO QUE a Lei Federal n° 13.019/2014, trata do Marco Regulatório das Organizações da Sociedade Civil – MROSC, precisamente no seu art. 29, onde versa sobre",
 "link": "https://data.queridodiario.ok.org.br/3302403/2026-12-23/a68f227d6d8349b4d88c3b19937ccd118a2906b7.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Apucarana",
+"uf": "PR",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "geral anual’. § 3º As reposições previstas nas alíneas ‘a’ e ‘b’ do inciso IV e o concurso público previsto no inciso V dependem de parecer prévio do Comitê, instruído com a demonstração da vacância e da ausência de aumento de despesa. § 4º As contratações temporárias previstas na alínea ‘c’ do inciso IV restringem-se a situações de excepcional interesse público em serviços essenciais e dependem de parecer prévio do Comitê, salvo em situação de emergência ou calamidade pública.” Art. 2º Para as vedações incluídas ou ampliadas por este Decreto, considera-se início da aplicação das medidas a data de sua publicação, mantida a data de publicação do Decreto nº 413/2026 para as demais. Art. 3º Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário. Município de Apucarana, em 22 de dezembro de 2026. RODOLFO MOTA Prefeito Municipal Diário Oficial do Município",
+"link": "https://data.queridodiario.ok.org.br/4101408/2026-12-22/03ad54cb3bdbf0ea474c366f2899e2a1c19d834d.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Estrela",
+"uf": "RS",
+"data": "2026-12-22",
+"setores": [
+"Saúde",
+"Educação"
+],
+"trecho": "357­26 ­ Retifica em parte Edital de PSS 352­26 357­26 ­ Retifica em parte Edital de PSS 352­26.pdf Edital 1110/2026, de 15/12/2026 09­2026 ­ Resultado definitivo da prova de títulos, classificação preliminar e convocação para sorteio de desempate 09­2026 ­ Resultado definitivo da prova de títulos, classificação preliminar e convocação para sorteio de desempate.pdf Lei Lei 8522/2026, de 22/12/2026 Autoriza o Poder Executivo a contratar, em situação de emergência e excepcional interesse público, em caráter temporário, na forma do art. 37, inciso IX, da Constituição Federal, profissionais para atuação na Secretaria Municipal de Saúde. Lei Municipal n° 8.522.pdf Lei 8523/2026, de 22/12/2026 Altera a Lei Municipal nº 7.263, de 30 de dezembro de 2019, e a Lei Municipal nº 2.001, de 28 de fevereiro de 1989, para ampliar o número de vagas dos cargos de Professor e Monitor da Educação, e dá outras providências",
+"link": "https://data.queridodiario.ok.org.br/4307807/2026-12-22/fd79777a73b2df2713ded397384ef7064227259f.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Bela Vista",
+"uf": "MS",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "DECRETOS 5 ............................................................................................................................................... ESTADO DE MATO GROSSO DO SUL MUNICÍPIO DE BELA VISTA Gabinete do Prefeito Rua Santo Afonso, 660 – Centro CEP: 79260-000 – Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br DECRETO Nº 11.075/2026 – EXECUTIVO MUNICIPAL “Declara situação de emergência, nível II, em partes das áreas urbana e rural do Município de Bela Vista – MS afetadas por Inundações (COBRADE 1.2.1.0.0), conforme a Portaria MDR nº 260, de 2 de fevereiro de 2022” O Prefeito do Município de Bela Vista, Estado de Mato Grosso do Sul, no uso de suas atribuições legais, conferidas pela Lei Orgânica do Município, de 5 de abril de 1990, e pelo inciso VI do art. 8º da Lei Federal nº 12.608, de 10 de abril",
+"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-22/807cee304453d3eb39443ccd084925b5a4cc4bad.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Bela Vista",
+"uf": "MS",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "pessoas; VII – que a cheia erodiu a margem do Rio Apa junto à cabeceira brasileira da ponte internacional e rompeu trecho da rede de esgoto; VIII – que a inundação acarretou danos humanos, materiais e ambientais e prejuízos econômicos e sociais; IX – que o parecer da Coordenadoria Municipal de Proteção e Defesa Civil, que relata a ocorrência do desastre, é favorável à declaração de situação de emergência; D E C R E T A: Art. 1º. Fica declarada situação de emergência nas áreas do Município contidas no Formulário de Informações do Desastre – FIDE e nos demais documentos anexos a este Decreto, em virtude do desastre classificado e codificado como Inundações (COBRADE 1.2.1.0.0), ocorrido a partir de 11 de dezembro de 2026, de nível II, conforme a Portaria MDR nº 260, de 2 de fevereiro de 2022. Art. 2º. Autoriza-se a mobilização de todos os órgãos municipais",
+"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-22/807cee304453d3eb39443ccd084925b5a4cc4bad.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Comendador Levy Gasparian",
+"uf": "RJ",
+"data": "2026-12-22",
+"setores": [
+"Saúde",
+"Limpeza e meio ambiente"
+],
+"trecho": "Art. 1º Ficam considerados ponto facultativo nas repartições públicas municipais os dias 23, 24, 30 e 31 de dezembro de 2026. § 1º O expediente será normal, sob a responsabilidade dos respectivos chefes, nos serviços essenciais, especialmente os de saúde, limpeza urbana e coleta de lixo; na Coordenadoria Municipal de Defesa Civil e nos demais órgãos e setores envolvidos nas ações de resposta, reabilitação e reconstrução relativas à situação de emergência declarada pelo Decreto nº 2.714, de 30 de novembro de 2026, cujos processos administrativos manterão a tramitação prioritária prevista em seu art. 8º; bem como nas demais repartições cujas atividades não possam ser suspensas, em virtude de exigências técnicas ou por motivo de interesse público. § 2º Os órgãos integrantes do Gabinete de Gerenciamento de Crise e de Avaliação de Danos – GGCAD, instituído pelo Decreto nº 2.715, de 30",
+"link": "https://data.queridodiario.ok.org.br/3300951/2026-12-22/c8d7c821a1c46d21ef555b5fabd171ead1497efb.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Grande",
+"uf": "MS",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "moralidade, publicidade e eficiência, bem como aos princípios da transparência, economicidade e interesse público, torna público o resultado do procedimento administrativo de seleção de fornecedor destinado à aquisição de bens de assistência humanitária às famílias atingidas pelo evento climático ocorrido em 10 de setembro de 2026, classificado como Tempestade Local/Convectiva – Vendaval, COBRADE 1.3.2.1.5. A presente aquisição decorre da Situação de Emergência declarada pelo Decreto Municipal nº 16.735, de 11 de setembro de 2026, reconhecida pelo Governo Federal por meio da Portaria SEDEC/MIDR nº 3.065, de 15 de setembro de 2026, e encontra- se vinculada ao Protocolo nº RES-MS-5002704-20260922-05, registrado no Sistema Integrado de Informações sobre Desastres – S2ID, sob o Processo SEI Federal nº 59052.040370/2026-64. Os recursos financeiros destinados à execução da referida ação foram",
+"link": "https://data.queridodiario.ok.org.br/5002704/2026-12-22/627161b6ec29d2d4b49913bdb58010ac643e3705.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Grande",
+"uf": "MS",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "como aos princípios da transparência, economicidade e interesse público, torna público o resultado do procedimento administrativo de seleção de fornecedor destinado à aquisição de materiais para o restabelecimento das condições de habitabilidade das moradias atingidas pelo evento climático ocorrido em 10 de setembro de 2026, classificado como Tempestade Local/Convectiva – Vendaval, COBRADE 1.3.2.1.5. A presente aquisição decorre da Situação de Emergência declarada pelo Decreto Municipal nº 16.735, de 11 de setembro de 2026, reconhecida pelo Governo Federal por meio da Portaria SEDEC/MIDR nº 3.065, de 15 de setembro de 2026, e encontra- se vinculada ao Protocolo nº RES-MS-5002704-20261013-11, registrado no Sistema Integrado de Informações sobre Desastres – S2ID, sob o Processo SEI Federal nº 59052.040538/2026-31. Os recursos financeiros destinados à execução da referida ação foram",
+"link": "https://data.queridodiario.ok.org.br/5002704/2026-12-22/627161b6ec29d2d4b49913bdb58010ac643e3705.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Cristópolis",
+"uf": "BA",
+"data": "2026-12-22",
+"setores": [],
+"trecho": "PORTARIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Certificação Digital: SLECXXIK-KQCJGTH2-LQTNTATK-JNHINSZA Versão eletrônica disponível em: https://doem.org.br/ba/cristopolis ESTADO DA BAHIA PREFEITURA MUNICIPAL DE CRISTÓPOLIS DECRETO Nº 031, DE 22 DE DEZEMBRO DE 2026. Declara situação de emergência no abastecimento de água potável no Município de Cristópolis, autoriza medidas emergenciais de atendimento à população, estabelece procedimentos para apuração e ressarcimento das despesas decorrentes das falhas na prestação dos serviços da EMBASA e dá outras providências. O PREFEITO MUNICIPAL DE CRISTÓPOLIS, ESTADO DA BAHIA, no uso das atribuições que lhe confere a Lei Orgânica Municipal, CONSIDERANDO que o fornecimento",
+"link": "https://data.queridodiario.ok.org.br/2909703/2026-12-22/2eff2ca67dae3e71f00c18468a9cc529ea5d37d9.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Cristópolis",
+"uf": "BA",
+"data": "2026-12-22",
+"setores": [
+"Saúde",
+"Limpeza e meio ambiente"
+],
+"trecho": "br/ba/cristopolis ESTADO DA BAHIA PREFEITURA MUNICIPAL DE CRISTÓPOLIS CONSIDERANDO a necessidade de atuação imediata do Poder Público Municipal para assegurar o acesso à água potável, preservar a saúde pública e evitar o agravamento dos prejuízos suportados pela população; DECRETA: Art. 1º Fica declarada situação de emergência administrativa e sanitária no Município de Cristópolis, em decorrência das reiteradas interrupções no abastecimento de água potável nas localidades atendidas pela Empresa Baiana de Águas e Saneamento S.A. – EMBASA. Parágrafo único. A situação de emergência abrange a sede municipal e as localidades de Cantinho, Santa Rosa, Sítio José Hermenegildo, Cerquinha, Pederneira, Mata do Cedro e Gameleira, bem como as demais localidades sob responsabilidade da EMBASA em que seja constatada a interrupção ou insuficiência do abastecimento Art. 2º As Secretarias Municipais",
+"link": "https://data.queridodiario.ok.org.br/2909703/2026-12-22/2eff2ca67dae3e71f00c18468a9cc529ea5d37d9.pdf"
 },
 {
 "tipo": "Compra em planejamento",
@@ -432,75 +582,6 @@
 "setores": [],
 "trecho": "Memorando nº 295/2026, adotando como razões de decidir, no que se refere à realização da audiência pública, os fundamentos constantes do Parecer Jurídico nº 077/2026. Clique aqui para acessar o ato: MEMORANDO-N.o-296-2026-202612220915.pdf PLANO ANUAL DE CONTRATAÇÕES DO LEGISLATIVO Nº 3, DE 22 DE DEZEMBRO DE 2026. PLANO ANUAL DE CONTRATAÇÕES DA CÂMARA MUNICIPAL DE HORIZONTINA - 2027. Clique aqui para acessar o Plano de Contratações Anual: PAC_2027.pdf EDITAL DE AUDIÊNCIA PÚBLICA - CMV Nº 18, DE 22 DE DEZEMBRO DE 2026. Audiência Pública para discussão do Projeto de Lei nº 65/2026, que “Autoriza o Poder Executivo Municipal a modificar zoneamento e dá outras providências.\" CLIQUE AQUI PARA ACESSAR O ATO: 18_EDITAL-DE-CONVOCACAO-PARA-AUDIENCIA-PUBLICA-N.o-18-2026-PL 66-2026.pdf EXTRATO DE CONTRATO - LEGISLATIVO Nº 21, DE 22 DE DEZEMBRO DE 2026. EXTRATO DO",
 "link": "https://data.queridodiario.ok.org.br/4309605/2026-12-22/2be24f3749ba9a3899c8390546f8a6148d5b621e.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Apucarana",
-"uf": "PR",
-"data": "2026-12-22",
-"setores": [],
-"trecho": "geral anual’. § 3º As reposições previstas nas alíneas ‘a’ e ‘b’ do inciso IV e o concurso público previsto no inciso V dependem de parecer prévio do Comitê, instruído com a demonstração da vacância e da ausência de aumento de despesa. § 4º As contratações temporárias previstas na alínea ‘c’ do inciso IV restringem-se a situações de excepcional interesse público em serviços essenciais e dependem de parecer prévio do Comitê, salvo em situação de emergência ou calamidade pública.” Art. 2º Para as vedações incluídas ou ampliadas por este Decreto, considera-se início da aplicação das medidas a data de sua publicação, mantida a data de publicação do Decreto nº 413/2026 para as demais. Art. 3º Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário. Município de Apucarana, em 22 de dezembro de 2026. RODOLFO MOTA Prefeito Municipal Diário Oficial do Município",
-"link": "https://data.queridodiario.ok.org.br/4101408/2026-12-22/03ad54cb3bdbf0ea474c366f2899e2a1c19d834d.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Grande",
-"uf": "MS",
-"data": "2026-12-22",
-"setores": [],
-"trecho": "moralidade, publicidade e eficiência, bem como aos princípios da transparência, economicidade e interesse público, torna público o resultado do procedimento administrativo de seleção de fornecedor destinado à aquisição de bens de assistência humanitária às famílias atingidas pelo evento climático ocorrido em 10 de setembro de 2026, classificado como Tempestade Local/Convectiva – Vendaval, COBRADE 1.3.2.1.5. A presente aquisição decorre da Situação de Emergência declarada pelo Decreto Municipal nº 16.735, de 11 de setembro de 2026, reconhecida pelo Governo Federal por meio da Portaria SEDEC/MIDR nº 3.065, de 15 de setembro de 2026, e encontra- se vinculada ao Protocolo nº RES-MS-5002704-20260922-05, registrado no Sistema Integrado de Informações sobre Desastres – S2ID, sob o Processo SEI Federal nº 59052.040370/2026-64. Os recursos financeiros destinados à execução da referida ação foram",
-"link": "https://data.queridodiario.ok.org.br/5002704/2026-12-22/627161b6ec29d2d4b49913bdb58010ac643e3705.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Grande",
-"uf": "MS",
-"data": "2026-12-22",
-"setores": [],
-"trecho": "como aos princípios da transparência, economicidade e interesse público, torna público o resultado do procedimento administrativo de seleção de fornecedor destinado à aquisição de materiais para o restabelecimento das condições de habitabilidade das moradias atingidas pelo evento climático ocorrido em 10 de setembro de 2026, classificado como Tempestade Local/Convectiva – Vendaval, COBRADE 1.3.2.1.5. A presente aquisição decorre da Situação de Emergência declarada pelo Decreto Municipal nº 16.735, de 11 de setembro de 2026, reconhecida pelo Governo Federal por meio da Portaria SEDEC/MIDR nº 3.065, de 15 de setembro de 2026, e encontra- se vinculada ao Protocolo nº RES-MS-5002704-20261013-11, registrado no Sistema Integrado de Informações sobre Desastres – S2ID, sob o Processo SEI Federal nº 59052.040538/2026-31. Os recursos financeiros destinados à execução da referida ação foram",
-"link": "https://data.queridodiario.ok.org.br/5002704/2026-12-22/627161b6ec29d2d4b49913bdb58010ac643e3705.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Estrela",
-"uf": "RS",
-"data": "2026-12-22",
-"setores": [
-"Saúde",
-"Educação"
-],
-"trecho": "357­26 ­ Retifica em parte Edital de PSS 352­26 357­26 ­ Retifica em parte Edital de PSS 352­26.pdf Edital 1110/2026, de 15/12/2026 09­2026 ­ Resultado definitivo da prova de títulos, classificação preliminar e convocação para sorteio de desempate 09­2026 ­ Resultado definitivo da prova de títulos, classificação preliminar e convocação para sorteio de desempate.pdf Lei Lei 8522/2026, de 22/12/2026 Autoriza o Poder Executivo a contratar, em situação de emergência e excepcional interesse público, em caráter temporário, na forma do art. 37, inciso IX, da Constituição Federal, profissionais para atuação na Secretaria Municipal de Saúde. Lei Municipal n° 8.522.pdf Lei 8523/2026, de 22/12/2026 Altera a Lei Municipal nº 7.263, de 30 de dezembro de 2019, e a Lei Municipal nº 2.001, de 28 de fevereiro de 1989, para ampliar o número de vagas dos cargos de Professor e Monitor da Educação, e dá outras providências",
-"link": "https://data.queridodiario.ok.org.br/4307807/2026-12-22/fd79777a73b2df2713ded397384ef7064227259f.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Bela Vista",
-"uf": "MS",
-"data": "2026-12-22",
-"setores": [],
-"trecho": "DECRETOS 5 ............................................................................................................................................... ESTADO DE MATO GROSSO DO SUL MUNICÍPIO DE BELA VISTA Gabinete do Prefeito Rua Santo Afonso, 660 – Centro CEP: 79260-000 – Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br DECRETO Nº 11.075/2026 – EXECUTIVO MUNICIPAL “Declara situação de emergência, nível II, em partes das áreas urbana e rural do Município de Bela Vista – MS afetadas por Inundações (COBRADE 1.2.1.0.0), conforme a Portaria MDR nº 260, de 2 de fevereiro de 2022” O Prefeito do Município de Bela Vista, Estado de Mato Grosso do Sul, no uso de suas atribuições legais, conferidas pela Lei Orgânica do Município, de 5 de abril de 1990, e pelo inciso VI do art. 8º da Lei Federal nº 12.608, de 10 de abril",
-"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-22/807cee304453d3eb39443ccd084925b5a4cc4bad.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Bela Vista",
-"uf": "MS",
-"data": "2026-12-22",
-"setores": [],
-"trecho": "pessoas; VII – que a cheia erodiu a margem do Rio Apa junto à cabeceira brasileira da ponte internacional e rompeu trecho da rede de esgoto; VIII – que a inundação acarretou danos humanos, materiais e ambientais e prejuízos econômicos e sociais; IX – que o parecer da Coordenadoria Municipal de Proteção e Defesa Civil, que relata a ocorrência do desastre, é favorável à declaração de situação de emergência; D E C R E T A: Art. 1º. Fica declarada situação de emergência nas áreas do Município contidas no Formulário de Informações do Desastre – FIDE e nos demais documentos anexos a este Decreto, em virtude do desastre classificado e codificado como Inundações (COBRADE 1.2.1.0.0), ocorrido a partir de 11 de dezembro de 2026, de nível II, conforme a Portaria MDR nº 260, de 2 de fevereiro de 2022. Art. 2º. Autoriza-se a mobilização de todos os órgãos municipais",
-"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-22/807cee304453d3eb39443ccd084925b5a4cc4bad.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Comendador Levy Gasparian",
-"uf": "RJ",
-"data": "2026-12-22",
-"setores": [
-"Saúde",
-"Limpeza e meio ambiente"
-],
-"trecho": "Art. 1º Ficam considerados ponto facultativo nas repartições públicas municipais os dias 23, 24, 30 e 31 de dezembro de 2026. § 1º O expediente será normal, sob a responsabilidade dos respectivos chefes, nos serviços essenciais, especialmente os de saúde, limpeza urbana e coleta de lixo; na Coordenadoria Municipal de Defesa Civil e nos demais órgãos e setores envolvidos nas ações de resposta, reabilitação e reconstrução relativas à situação de emergência declarada pelo Decreto nº 2.714, de 30 de novembro de 2026, cujos processos administrativos manterão a tramitação prioritária prevista em seu art. 8º; bem como nas demais repartições cujas atividades não possam ser suspensas, em virtude de exigências técnicas ou por motivo de interesse público. § 2º Os órgãos integrantes do Gabinete de Gerenciamento de Crise e de Avaliação de Danos – GGCAD, instituído pelo Decreto nº 2.715, de 30",
-"link": "https://data.queridodiario.ok.org.br/3300951/2026-12-22/c8d7c821a1c46d21ef555b5fabd171ead1497efb.pdf"
 },
 {
 "tipo": "Verba liberada",
@@ -1179,6 +1260,59 @@
 "link": "https://data.queridodiario.ok.org.br/3301306/2026-12-22/67bcc1fd777cc67fc736dd1d2408274b4ce5d570.pdf"
 },
 {
+"tipo": "Emergência",
+"cidade": "Maragogipe",
+"uf": "BA",
+"data": "2026-12-21",
+"setores": [
+"Saúde"
+],
+"trecho": "00 2.051 Bloco da Proteção Social Especial de Média e Alta Complexidade 264.000,00 264.000,00 2.053 Bloco da Gestão do SUAS 165.000,00 165.000,00 2.054 Primeira Infância no SUAS 135.000,00 135.000,00 2.055 Execução de Emendas Parlamentares para Estruturação SUAS - Custeio 140.000,00 140.000,00 2.056 Execução de Emendas Parlamentares para Estruturação SUAS - Investimento 139.000,00 139.000,00 2.057 Gestão e Execução de Serviços em Situação de Emergência e Calamidade - SUAS 2.706.000,00 2.706.000,00 Soma do Programa 2.706.000,00 2.706.000,00 Soma da SubFunção 7.931.000,00 7.931.000,00 Soma da Função 10 Saúde 125 Normatização e Fiscalização 5 SAÚDE INTEGRAL PARA TODOS 70.000,00 70.000,00 2.091 Manutenção dos Conselhos de Saúde 70.000,00 70.000,00 Soma do Programa 70.000,00 70.000,00 Soma da SubFunção 301 Atenção Básica 5 SAÚDE INTEGRAL PARA TODOS 590.000,00 590.000,00 1.020",
+"link": "https://data.queridodiario.ok.org.br/2920601/2026-12-21/78d6946a814324d87af77aa8efe10cb1fd0e8a09.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Maragogipe",
+"uf": "BA",
+"data": "2026-12-21",
+"setores": [
+"Obras"
+],
+"trecho": "00 2.051 Bloco da Proteção Social Especial de Média e Alta Complexidade 264.000,00 264.000,00 2.053 Bloco da Gestão do SUAS 165.000,00 165.000,00 2.054 Primeira Infância no SUAS 135.000,00 135.000,00 2.055 Execução de Emendas Parlamentares para Estruturação SUAS - Custeio 140.000,00 140.000,00 2.056 Execução de Emendas Parlamentares para Estruturação SUAS - Investimento 139.000,00 139.000,00 2.057 Gestão e Execução de Serviços em Situação de Emergência e Calamidade - SUAS 2.662.000,00 2.662.000,00 Soma do Programa 2.662.000,00 2.662.000,00 Soma da SubFunção 6.757.000,00 6.757.000,00 Soma da Função 15 Urbanismo 482 Habitação Urbana 6 REDE DE PROTEÇÃO E CIDADANIA 180.000,00 180.000,00 1.013 Construcao de Unidades Habitacionais 180.000,00 180.000,00 Soma do Programa 180.000,00 180.000,00 Soma da SubFunção 180.000,00 180.000,00 Soma da Função 6.757.000,00 180.000,00 6.937.000",
+"link": "https://data.queridodiario.ok.org.br/2920601/2026-12-21/78d6946a814324d87af77aa8efe10cb1fd0e8a09.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Ourinhos",
+"uf": "SP",
+"data": "2026-12-21",
+"setores": [],
+"trecho": "Serviço de Proteção em Situações de Calamidades Públicas e Emergências; CONSIDERANDO que o Termo de Aceite formaliza a adesão de estados, do Distrito Federal e de municípios ao cofinanciamento federal do Piso Variável de Alta Complexidade (PVAC), destinado à oferta do Serviço de Proteção em Situações de Calamidades Públicas e Emergências, para resposta a desastres; CONSIDERANDO que a adesão exige a comprovação do reconhecimento federal da situação de emergência ou de calamidade pública e o compromisso de manter o acolhimento e as provisões socioassistenciais enquanto durar o desabrigo ou o desalojamento; CONSIDERANDO que o prazo para formalização do aceite se encerra em 31 de dezembro de 2026; RESOLVE: Art. 1º Aprovar o Termo de Aceite do Serviço de Proteção em Situações de Calamidades Públicas e Emergências, no âmbito do Piso Variável de Alta Complexidade (PVAC), para adesão do Município",
+"link": "https://data.queridodiario.ok.org.br/3534708/2026-12-21/26f8401411227d3ccc0adc7162bcace137ab0757.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Ourinhos",
+"uf": "SP",
+"data": "2026-12-21",
+"setores": [
+"Assistência social"
+],
+"trecho": "Aceite, cuja assinatura será realizada pela Secretária Municipal de Assistência e Desenvolvimento Social no Sistema Nacional de Informações do SUAS (Sou SUAS). Art. 3º Fica o Município obrigado a manter o acolhimento e as provisões socioassistenciais enquanto durar o desabrigo ou o desalojamento, nos termos da Portaria MDS nº 1.172/2026. Art. 4º O Termo de Aceite terá validade de cinco anos, podendo ser apresentado antes ou durante a situação de emergência ou calamidade pública. Art. 5º Esta Resolução entra em vigor na data de sua publicação no Diário Oficial do Município de Ourinhos, com efeitos a partir da aprovação. Ourinhos, 21 de dezembro de 2026. SIMONE APARECIDA BOTELHO Diário Oficial Eletrônico do Município de Ourinhos Ano XXII - Edição 2238 - Segunda-feira, 21 de Dezembro de 2026 111 de 111 Presidente do Conselho Municipal de Assistência Social ATOS DO PODER LEGISLATIVO",
+"link": "https://data.queridodiario.ok.org.br/3534708/2026-12-21/26f8401411227d3ccc0adc7162bcace137ab0757.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Rio Claro",
+"uf": "SP",
+"data": "2026-12-21",
+"setores": [
+"Assistência social"
+],
+"trecho": "de desastre, calamidade pública e emergência destina-se a garantir a sobrevivência, a dignidade e as seguranças socioassistenciais das pessoas e famílias atingidas. § 1º. Para os fins desta Lei, os conceitos de desastre, situação de emergência e estado de calamidade pública observarão o disposto no Decreto Federal nº 10.593, de 24 de dezembro de 2020, e os de emergência em assistência social, a regulamentação do Conselho Nacional de Assistência Social. § 2º. A provisão do benefício de que trata este artigo independe da existência de plano de contingência local ou da decretação de situação de emergência ou de estado de calamidade pública pelo Município, pelo Estado ou pela União. § 3º. Havendo risco à sobrevivência, serão dispensadas as exigências para o reconhecimento do direito que comprometam a agilidade do atendimento. Art. 24. O auxílio de que trata esta Seção",
+"link": "https://data.queridodiario.ok.org.br/3543907/2026-12-21/475fd63c2daa498a32997f0c7f0fa7bf0e8f2625.pdf"
+},
+{
 "tipo": "Compra em planejamento",
 "cidade": "Campo Mourão",
 "uf": "PR",
@@ -1307,59 +1441,6 @@
 "setores": [],
 "trecho": "G1kw%3D%3D%22%3A%223UBiB0NdhTRXIM%5C%2FEXnfXYravUYFKldtrJkjPMHPqyQAHlK9jIuLByOFY3fkPe6frHfpr%5C%2FwM07d8BlQeVSNEzig%3D%3D%22%7D&cidade=padrao Diário Oficial horizontina.atende.net ATOS OFICIAIS DO MUNICÍPIO DE HORIZONTINA/RS DIÁRIO OFICIAL ELETRÔNICO ATOS OFICIAIS DO MUNICÍPIO DE HORIZONTINA/RS Segunda-feira, 21 de dezembro de 2026 Edição Ordinária: nº 2540 horizontina.atende.net L.M.4.095/2022 Clique aqui para acessar o Plano de Contratações Anual: PAC_03_2026.pdf EDITAL DE AUDIÊNCIA PÚBLICA - CMV Nº 17, DE 21 DE DEZEMBRO DE 2026. Audiência Pública para discussão do Projeto de Lei nº 65/2026, que “Dispõe sobre o Serviço de Acolhimento em Família Acolhedora no âmbito do Município de Horizontina, revoga a Lei Municipal nº 3.926, de 26 de novembro de 2019, e dá outras providências” CLIQUE AQUI PARA ACESSAR O ATO: 17_EDITAL-DE-CONVOCACAO",
 "link": "https://data.queridodiario.ok.org.br/4309605/2026-12-21/c1d621c75cab51e352faf42771ad06d4ffcb2839.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Ourinhos",
-"uf": "SP",
-"data": "2026-12-21",
-"setores": [],
-"trecho": "Serviço de Proteção em Situações de Calamidades Públicas e Emergências; CONSIDERANDO que o Termo de Aceite formaliza a adesão de estados, do Distrito Federal e de municípios ao cofinanciamento federal do Piso Variável de Alta Complexidade (PVAC), destinado à oferta do Serviço de Proteção em Situações de Calamidades Públicas e Emergências, para resposta a desastres; CONSIDERANDO que a adesão exige a comprovação do reconhecimento federal da situação de emergência ou de calamidade pública e o compromisso de manter o acolhimento e as provisões socioassistenciais enquanto durar o desabrigo ou o desalojamento; CONSIDERANDO que o prazo para formalização do aceite se encerra em 31 de dezembro de 2026; RESOLVE: Art. 1º Aprovar o Termo de Aceite do Serviço de Proteção em Situações de Calamidades Públicas e Emergências, no âmbito do Piso Variável de Alta Complexidade (PVAC), para adesão do Município",
-"link": "https://data.queridodiario.ok.org.br/3534708/2026-12-21/26f8401411227d3ccc0adc7162bcace137ab0757.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Ourinhos",
-"uf": "SP",
-"data": "2026-12-21",
-"setores": [
-"Assistência social"
-],
-"trecho": "Aceite, cuja assinatura será realizada pela Secretária Municipal de Assistência e Desenvolvimento Social no Sistema Nacional de Informações do SUAS (Sou SUAS). Art. 3º Fica o Município obrigado a manter o acolhimento e as provisões socioassistenciais enquanto durar o desabrigo ou o desalojamento, nos termos da Portaria MDS nº 1.172/2026. Art. 4º O Termo de Aceite terá validade de cinco anos, podendo ser apresentado antes ou durante a situação de emergência ou calamidade pública. Art. 5º Esta Resolução entra em vigor na data de sua publicação no Diário Oficial do Município de Ourinhos, com efeitos a partir da aprovação. Ourinhos, 21 de dezembro de 2026. SIMONE APARECIDA BOTELHO Diário Oficial Eletrônico do Município de Ourinhos Ano XXII - Edição 2238 - Segunda-feira, 21 de Dezembro de 2026 111 de 111 Presidente do Conselho Municipal de Assistência Social ATOS DO PODER LEGISLATIVO",
-"link": "https://data.queridodiario.ok.org.br/3534708/2026-12-21/26f8401411227d3ccc0adc7162bcace137ab0757.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Rio Claro",
-"uf": "SP",
-"data": "2026-12-21",
-"setores": [
-"Assistência social"
-],
-"trecho": "de desastre, calamidade pública e emergência destina-se a garantir a sobrevivência, a dignidade e as seguranças socioassistenciais das pessoas e famílias atingidas. § 1º. Para os fins desta Lei, os conceitos de desastre, situação de emergência e estado de calamidade pública observarão o disposto no Decreto Federal nº 10.593, de 24 de dezembro de 2020, e os de emergência em assistência social, a regulamentação do Conselho Nacional de Assistência Social. § 2º. A provisão do benefício de que trata este artigo independe da existência de plano de contingência local ou da decretação de situação de emergência ou de estado de calamidade pública pelo Município, pelo Estado ou pela União. § 3º. Havendo risco à sobrevivência, serão dispensadas as exigências para o reconhecimento do direito que comprometam a agilidade do atendimento. Art. 24. O auxílio de que trata esta Seção",
-"link": "https://data.queridodiario.ok.org.br/3543907/2026-12-21/475fd63c2daa498a32997f0c7f0fa7bf0e8f2625.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Maragogipe",
-"uf": "BA",
-"data": "2026-12-21",
-"setores": [
-"Saúde"
-],
-"trecho": "00 2.051 Bloco da Proteção Social Especial de Média e Alta Complexidade 264.000,00 264.000,00 2.053 Bloco da Gestão do SUAS 165.000,00 165.000,00 2.054 Primeira Infância no SUAS 135.000,00 135.000,00 2.055 Execução de Emendas Parlamentares para Estruturação SUAS - Custeio 140.000,00 140.000,00 2.056 Execução de Emendas Parlamentares para Estruturação SUAS - Investimento 139.000,00 139.000,00 2.057 Gestão e Execução de Serviços em Situação de Emergência e Calamidade - SUAS 2.706.000,00 2.706.000,00 Soma do Programa 2.706.000,00 2.706.000,00 Soma da SubFunção 7.931.000,00 7.931.000,00 Soma da Função 10 Saúde 125 Normatização e Fiscalização 5 SAÚDE INTEGRAL PARA TODOS 70.000,00 70.000,00 2.091 Manutenção dos Conselhos de Saúde 70.000,00 70.000,00 Soma do Programa 70.000,00 70.000,00 Soma da SubFunção 301 Atenção Básica 5 SAÚDE INTEGRAL PARA TODOS 590.000,00 590.000,00 1.020",
-"link": "https://data.queridodiario.ok.org.br/2920601/2026-12-21/78d6946a814324d87af77aa8efe10cb1fd0e8a09.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Maragogipe",
-"uf": "BA",
-"data": "2026-12-21",
-"setores": [
-"Obras"
-],
-"trecho": "00 2.051 Bloco da Proteção Social Especial de Média e Alta Complexidade 264.000,00 264.000,00 2.053 Bloco da Gestão do SUAS 165.000,00 165.000,00 2.054 Primeira Infância no SUAS 135.000,00 135.000,00 2.055 Execução de Emendas Parlamentares para Estruturação SUAS - Custeio 140.000,00 140.000,00 2.056 Execução de Emendas Parlamentares para Estruturação SUAS - Investimento 139.000,00 139.000,00 2.057 Gestão e Execução de Serviços em Situação de Emergência e Calamidade - SUAS 2.662.000,00 2.662.000,00 Soma do Programa 2.662.000,00 2.662.000,00 Soma da SubFunção 6.757.000,00 6.757.000,00 Soma da Função 15 Urbanismo 482 Habitação Urbana 6 REDE DE PROTEÇÃO E CIDADANIA 180.000,00 180.000,00 1.013 Construcao de Unidades Habitacionais 180.000,00 180.000,00 Soma do Programa 180.000,00 180.000,00 Soma da SubFunção 180.000,00 180.000,00 Soma da Função 6.757.000,00 180.000,00 6.937.000",
-"link": "https://data.queridodiario.ok.org.br/2920601/2026-12-21/78d6946a814324d87af77aa8efe10cb1fd0e8a09.pdf"
 },
 {
 "tipo": "Verba liberada",
@@ -2435,6 +2516,101 @@
 "link": "https://data.queridodiario.ok.org.br/2803302/2026-12-19/d9eb3771c114138d92594862ff55a033a16f4517.pdf"
 },
 {
+"tipo": "Emergência",
+"cidade": "Bela Vista",
+"uf": "MS",
+"data": "2026-12-18",
+"setores": [
+"Obras",
+"Assistência social"
+],
+"trecho": "Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br CONSIDERANDO a situação de emergência declarada no Município de Bela Vista/MS, por meio do Decreto Municipal nº 11.056/2026, em decorrência das intensas e persistentes chuvas que atingem o território municipal; CONSIDERANDO o agravamento das condições climáticas e hidrológicas, com ocorrência de inundações, alagamentos, enxurradas e comprometimento da infraestrutura urbana e rural; CONSIDERANDO os danos materiais, ambientais, econômicos e sociais decorrentes dos eventos climáticos adversos, especialmente aqueles que atingem as famílias em situação de vulnerabilidade; CONSIDERANDO a necessidade de avaliação permanente da capacidade de resposta do Município, inclusive quanto à eventual necessidade de declaração de estado de calamidade pública; CONSIDERANDO a necessidade de centralização das decisões estratégicas",
+"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-18/3535af7f3c2492b5a8b1627494b87d869dfe98e4.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Bela Vista",
+"uf": "MS",
+"data": "2026-12-18",
+"setores": [],
+"trecho": "79260-000 – Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br § 1º. O Gabinete de Crise tem por finalidade planejar, coordenar, integrar, acompanhar e estabelecer prioridades para as ações governamentais destinadas ao enfrentamento dos efeitos das intensas chuvas e demais eventos climáticos adversos no Município. § 2º. O Gabinete de Crise atuará durante a vigência da situação de emergência, permanecendo em funcionamento na hipótese de superveniente declaração de estado de calamidade pública, bem como durante o período de recuperação, enquanto demonstrada a necessidade de sua manutenção, até sua desmobilização formal por ato do Chefe do Poder Executivo. § 3º. A instituição do Gabinete de Crise não substitui nem prejudica as competências legais da Coordenadoria Municipal de Proteção e Defesa Civil, das secretarias municipais e dos demais órgãos e entidades da",
+"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-18/3535af7f3c2492b5a8b1627494b87d869dfe98e4.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Botucatu",
+"uf": "SP",
+"data": "2026-12-18",
+"setores": [
+"Assistência social"
+],
+"trecho": "Públicas e Emergências, celebrado pelo Município de Botucatu, por meio da Secretaria Municipal de Assistência Social, nos termos da Portaria MDS nº 1.172, de 20 de março de 2026. Parágrafo único. A aprovação do Termo de Aceite habilita o Município a requerer o cofinanciamento federal do Serviço, que compõe o Piso Variável de Alta Complexidade (PVAC), condicionado ao reconhecimento federal da situação de emergência ou do estado de calamidade pública pelo Ministério da Integração e Desenvolvimento Regional (MIDR) e ao encaminhamento formal do requerimento ao Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). - Art. 2º - O Termo de Aceite terá validade de 5 (cinco) anos, conforme o art. 11 da Portaria MDS nº 1.172, de 20 de março de 2026. - Art. 3º - Esta resolução entra em vigor na data de sua aprovação. Botucatu, 18",
+"link": "https://data.queridodiario.ok.org.br/3507506/2026-12-18/09be0c3e20217b23e3358965784252251e224b0f.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Limpo Paulista",
+"uf": "SP",
+"data": "2026-12-18",
+"setores": [
+"Obras"
+],
+"trecho": "e acompanhamento das providências administrativas, orçamentárias e financeiras necessárias à continuidade da gestão municipal; CONSIDERANDO as fortes e históricas chuvas que vêm atingindo o Município de Campo Limpo Paulista, com reflexos sobre a infraestrutura urbana, a prestação dos serviços públicos e a necessidade de atuação coordenada das unidades administrativas; CONSIDERANDO que o Município se encontra sob situação de emergência, declarada por ato próprio, em razão dos eventos climáticos e de seus impactos, exigindo disponibilidade administrativa para acompanhamento, planejamento, articulação institucional e adoção das providências necessárias; CONSIDERANDO a necessidade de assegurar a cont inu idade dos atos admin is t rat ivos indispensáveis ao funcionamento da Administração Municipal, especialmente aqueles relacionados à gestão orçamentária",
+"link": "https://data.queridodiario.ok.org.br/3509601/2026-12-18/2846501dcc73eef28a79d084c922bb01da363761.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Limpo Paulista",
+"uf": "SP",
+"data": "2026-12-18",
+"setores": [
+"Obras"
+],
+"trecho": "especialmente: I – a d i s p o n i b i l i d a d e p a r a a n á l i s e e encaminhamento de demandas administrativas urgentes ou inadiáveis; II – o acompanhamento das providências orçamentárias, financeiras e administrativas necessárias à continuidade da gestão municipal; III – a articulação institucional e a adoção das providências necessárias ao enfrentamento dos impactos decorrentes das chuvas e da situação de emergência; IV – a continuidade dos procedimentos administrativos indispensáveis à execução de obras, serviços públicos, convênios, parcerias e demais ações prioritárias da Administração Municipal; V – a adoção de medidas necessárias à gestão de pessoas e à manutenção do funcionamento administrativo das unidades municipais. Art. 4º A suspensão parcial do recesso prevista neste Decreto não implica alteração generalizada do expediente",
+"link": "https://data.queridodiario.ok.org.br/3509601/2026-12-18/2846501dcc73eef28a79d084c922bb01da363761.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Santa Cruz Cabrália",
+"uf": "BA",
+"data": "2026-12-18",
+"setores": [
+"Obras",
+"Educação"
+],
+"trecho": "Portaria Normativa Interministerial nº 18, de 24 de abril de 2007, que institui o Programa BPC na Escola, destinado à promoção do acesso e da permanência na escola das pessoas com deficiência beneficiárias do Benefício de Prestação Continuada; Considerando a Portaria MC n° 369, de 29 de abril de 2020, relativa ao repasse emergencial de recursos federais para a execução de ações socioassistenciais e estruturação da rede do SUAS durante a situação de emergência decorrente da pandemia da COVID-19; Rua Pero Vaz de Caminha, no. 74 E-mail: cmasconselhomunicipalassist@gmail.com Edição 2.807 | Ano 10 18 de dezembro de 2026 Página 22 Certificação Digital: BDAWGLCH-X7VQ9MKL-KP5C4NF2-L6VFIEGF Versão eletrônica disponível em: http://www.santacruzcabralia.ba.gov.br Documento assinado digitalmente conforme MP nº 2.200-2/2001 de 24/08/2001, que institui a Infraestrutura de Chaves Públicas Brasileira",
+"link": "https://data.queridodiario.ok.org.br/2927705/2026-12-18/72d119b89fbb5829562c535a0eb10808a5d48f77.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Inocência",
+"uf": "MS",
+"data": "2026-12-18",
+"setores": [],
+"trecho": "às providências administrativas cabíveis e aos trâmites subsequentes. Inocência/MS, data da assinatura eletrônica. _____________________________________ Isabela Lovato Carneiro da Silva Pregoeira TERMO DE AUTORIZAÇÃO DA AUTORIDADE COMPETENTE DISPENSA N° 034/2026 PROCESSO ADMINISTRATIVO N 346/2026 CONSIDERANDO o Decreto Municipal nº 156/2026, de 09 de novembro de 2026, publicado em 10/11/2026, que declarou situação de emergência em razão do risco de interrupção do fornecimento de combustíveis à frota municipal; CONSIDERANDO que a data de ocorrência da situação emergencial encontra-se certificada nos autos, devendo o prazo do contrato observar o limite máximo de 1 (um) ano contado dessa data, nos termos do art. 75, inciso VIII, da Lei Federal nº 14.133/2021 e da tese fixada pelo Supremo Tribunal Federal na ADI nº 6.890, bem como a vigência do Decreto Municipal",
+"link": "https://data.queridodiario.ok.org.br/5004403/2026-12-18/970f59ed5b07b5b7e0d650616430d876e91e9864.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Mourão",
+"uf": "PR",
+"data": "2026-12-18",
+"setores": [
+"Assistência social"
+],
+"trecho": "Campo Mourão e terá como critérios: I - Criança nascida que pertença a família, preferencialmente com renda familiar mensal per capita igual ou inferior 1/4 (um quarto) do salário mínimo; II - Família advinda de situações de vulnerabilidade temporária, com primazia ao público prioritário da Assistência Social, conforme Resolução CIT nº 01/2013 e Resolução CNAS nº 01/2023; III - Família que tenha sido diretamente atingida por situação de emergência ou calamidade pública reconhecida pelo Poder Público competente. § 1º A Secretaria Municipal de Assistência Social, através dos serviços da Política Municipal de Assistência Social, seguirá os seguintes procedimentos para a concessão do benefício: I - Preenchimento de cadastro socioeconômico junto à família da criança nascida, em território de abrangência da moradia da família; Orgão Oficial Eletrônico - 1926 Campo Mourão",
+"link": "https://data.queridodiario.ok.org.br/4104303/2026-12-18/4fdb9ff7b0c657ba25ffaf8931fedf86d6e48325.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Campo Mourão",
+"uf": "PR",
+"data": "2026-12-18",
+"setores": [],
+"trecho": "desde que tenham como domicílio principal o município de Campo Mourão e que atendam aos critérios I e III deste artigo; V - Pessoas em privação de liberdade (em instituição prisional, em regime de semiliberdade) que tenham como domicílio principal o município de Campo Mourão e que atendam aos critérios I e III deste artigo; VI - Pessoas advindas de comunidades tradicionais; VII - Família que tenha sido diretamente atingida por situação de emergência ou calamidade pública reconhecida pelo Poder Público competente. § 1º Para a concessão do referido benefício, deverão ser observados as seguintes regras: I - O requerimento para concessão (Anexo Único deste Decreto) do benefício será preenchido pelo servidor responsável pelo atendimento no Cemitério Municipal, das 7h00 às 18h00, mediante o preenchimento de formulário específico e apresentação obrigatória de comprovante de residência",
+"link": "https://data.queridodiario.ok.org.br/4104303/2026-12-18/4fdb9ff7b0c657ba25ffaf8931fedf86d6e48325.pdf"
+},
+{
 "tipo": "Compra em planejamento",
 "cidade": "Valinhos",
 "uf": "SP",
@@ -2670,101 +2846,6 @@
 "data": "2026-12-18",
 "setores": [],
 "trecho": "foram de R$ 40.859,45 no Plano Financeiro, R$ 3.055.618,33 no Plano Previdenciário e R$ 13.288,27 na Taxa de Administração. Os membros do Conselho Fiscal deliberaram sobre os Balancetes Contábeis, os Demonstrativos Financeiros por Fundo e os Rendimentos das Aplicações referentes ao mês de novembro de 2026, os quais foram aprovados por unanimidade. Seguindo a sequência, passou-se ao item dois da pauta, referente à apresentação do Plano de Contratações Anual da PREVISCAM para o exercício de 2027, sendo apresentado pela Gerente Administrativa da PREVISCAM, Sra. Caroline Mirotto, que iniciou a apresentação, destacando que o Plano foi elaborado de acordo com o orçamento aprovado. A Gerente apresentou todos os 48 itens, destinados à manutenção das unidades administrativas da PREVISCAM, com previsão anual total de R$ 1.029.196,01, discriminando os objetos, as modalidades de contratação, os",
-"link": "https://data.queridodiario.ok.org.br/4104303/2026-12-18/4fdb9ff7b0c657ba25ffaf8931fedf86d6e48325.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Bela Vista",
-"uf": "MS",
-"data": "2026-12-18",
-"setores": [
-"Obras",
-"Assistência social"
-],
-"trecho": "Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br CONSIDERANDO a situação de emergência declarada no Município de Bela Vista/MS, por meio do Decreto Municipal nº 11.056/2026, em decorrência das intensas e persistentes chuvas que atingem o território municipal; CONSIDERANDO o agravamento das condições climáticas e hidrológicas, com ocorrência de inundações, alagamentos, enxurradas e comprometimento da infraestrutura urbana e rural; CONSIDERANDO os danos materiais, ambientais, econômicos e sociais decorrentes dos eventos climáticos adversos, especialmente aqueles que atingem as famílias em situação de vulnerabilidade; CONSIDERANDO a necessidade de avaliação permanente da capacidade de resposta do Município, inclusive quanto à eventual necessidade de declaração de estado de calamidade pública; CONSIDERANDO a necessidade de centralização das decisões estratégicas",
-"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-18/3535af7f3c2492b5a8b1627494b87d869dfe98e4.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Bela Vista",
-"uf": "MS",
-"data": "2026-12-18",
-"setores": [],
-"trecho": "79260-000 – Bela Vista – MS E-mail: gabinete@belavista.ms.gov.br § 1º. O Gabinete de Crise tem por finalidade planejar, coordenar, integrar, acompanhar e estabelecer prioridades para as ações governamentais destinadas ao enfrentamento dos efeitos das intensas chuvas e demais eventos climáticos adversos no Município. § 2º. O Gabinete de Crise atuará durante a vigência da situação de emergência, permanecendo em funcionamento na hipótese de superveniente declaração de estado de calamidade pública, bem como durante o período de recuperação, enquanto demonstrada a necessidade de sua manutenção, até sua desmobilização formal por ato do Chefe do Poder Executivo. § 3º. A instituição do Gabinete de Crise não substitui nem prejudica as competências legais da Coordenadoria Municipal de Proteção e Defesa Civil, das secretarias municipais e dos demais órgãos e entidades da",
-"link": "https://data.queridodiario.ok.org.br/5002100/2026-12-18/3535af7f3c2492b5a8b1627494b87d869dfe98e4.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Botucatu",
-"uf": "SP",
-"data": "2026-12-18",
-"setores": [
-"Assistência social"
-],
-"trecho": "Públicas e Emergências, celebrado pelo Município de Botucatu, por meio da Secretaria Municipal de Assistência Social, nos termos da Portaria MDS nº 1.172, de 20 de março de 2026. Parágrafo único. A aprovação do Termo de Aceite habilita o Município a requerer o cofinanciamento federal do Serviço, que compõe o Piso Variável de Alta Complexidade (PVAC), condicionado ao reconhecimento federal da situação de emergência ou do estado de calamidade pública pelo Ministério da Integração e Desenvolvimento Regional (MIDR) e ao encaminhamento formal do requerimento ao Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). - Art. 2º - O Termo de Aceite terá validade de 5 (cinco) anos, conforme o art. 11 da Portaria MDS nº 1.172, de 20 de março de 2026. - Art. 3º - Esta resolução entra em vigor na data de sua aprovação. Botucatu, 18",
-"link": "https://data.queridodiario.ok.org.br/3507506/2026-12-18/09be0c3e20217b23e3358965784252251e224b0f.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Limpo Paulista",
-"uf": "SP",
-"data": "2026-12-18",
-"setores": [
-"Obras"
-],
-"trecho": "e acompanhamento das providências administrativas, orçamentárias e financeiras necessárias à continuidade da gestão municipal; CONSIDERANDO as fortes e históricas chuvas que vêm atingindo o Município de Campo Limpo Paulista, com reflexos sobre a infraestrutura urbana, a prestação dos serviços públicos e a necessidade de atuação coordenada das unidades administrativas; CONSIDERANDO que o Município se encontra sob situação de emergência, declarada por ato próprio, em razão dos eventos climáticos e de seus impactos, exigindo disponibilidade administrativa para acompanhamento, planejamento, articulação institucional e adoção das providências necessárias; CONSIDERANDO a necessidade de assegurar a cont inu idade dos atos admin is t rat ivos indispensáveis ao funcionamento da Administração Municipal, especialmente aqueles relacionados à gestão orçamentária",
-"link": "https://data.queridodiario.ok.org.br/3509601/2026-12-18/2846501dcc73eef28a79d084c922bb01da363761.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Limpo Paulista",
-"uf": "SP",
-"data": "2026-12-18",
-"setores": [
-"Obras"
-],
-"trecho": "especialmente: I – a d i s p o n i b i l i d a d e p a r a a n á l i s e e encaminhamento de demandas administrativas urgentes ou inadiáveis; II – o acompanhamento das providências orçamentárias, financeiras e administrativas necessárias à continuidade da gestão municipal; III – a articulação institucional e a adoção das providências necessárias ao enfrentamento dos impactos decorrentes das chuvas e da situação de emergência; IV – a continuidade dos procedimentos administrativos indispensáveis à execução de obras, serviços públicos, convênios, parcerias e demais ações prioritárias da Administração Municipal; V – a adoção de medidas necessárias à gestão de pessoas e à manutenção do funcionamento administrativo das unidades municipais. Art. 4º A suspensão parcial do recesso prevista neste Decreto não implica alteração generalizada do expediente",
-"link": "https://data.queridodiario.ok.org.br/3509601/2026-12-18/2846501dcc73eef28a79d084c922bb01da363761.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Santa Cruz Cabrália",
-"uf": "BA",
-"data": "2026-12-18",
-"setores": [
-"Obras",
-"Educação"
-],
-"trecho": "Portaria Normativa Interministerial nº 18, de 24 de abril de 2007, que institui o Programa BPC na Escola, destinado à promoção do acesso e da permanência na escola das pessoas com deficiência beneficiárias do Benefício de Prestação Continuada; Considerando a Portaria MC n° 369, de 29 de abril de 2020, relativa ao repasse emergencial de recursos federais para a execução de ações socioassistenciais e estruturação da rede do SUAS durante a situação de emergência decorrente da pandemia da COVID-19; Rua Pero Vaz de Caminha, no. 74 E-mail: cmasconselhomunicipalassist@gmail.com Edição 2.807 | Ano 10 18 de dezembro de 2026 Página 22 Certificação Digital: BDAWGLCH-X7VQ9MKL-KP5C4NF2-L6VFIEGF Versão eletrônica disponível em: http://www.santacruzcabralia.ba.gov.br Documento assinado digitalmente conforme MP nº 2.200-2/2001 de 24/08/2001, que institui a Infraestrutura de Chaves Públicas Brasileira",
-"link": "https://data.queridodiario.ok.org.br/2927705/2026-12-18/72d119b89fbb5829562c535a0eb10808a5d48f77.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Inocência",
-"uf": "MS",
-"data": "2026-12-18",
-"setores": [],
-"trecho": "às providências administrativas cabíveis e aos trâmites subsequentes. Inocência/MS, data da assinatura eletrônica. _____________________________________ Isabela Lovato Carneiro da Silva Pregoeira TERMO DE AUTORIZAÇÃO DA AUTORIDADE COMPETENTE DISPENSA N° 034/2026 PROCESSO ADMINISTRATIVO N 346/2026 CONSIDERANDO o Decreto Municipal nº 156/2026, de 09 de novembro de 2026, publicado em 10/11/2026, que declarou situação de emergência em razão do risco de interrupção do fornecimento de combustíveis à frota municipal; CONSIDERANDO que a data de ocorrência da situação emergencial encontra-se certificada nos autos, devendo o prazo do contrato observar o limite máximo de 1 (um) ano contado dessa data, nos termos do art. 75, inciso VIII, da Lei Federal nº 14.133/2021 e da tese fixada pelo Supremo Tribunal Federal na ADI nº 6.890, bem como a vigência do Decreto Municipal",
-"link": "https://data.queridodiario.ok.org.br/5004403/2026-12-18/970f59ed5b07b5b7e0d650616430d876e91e9864.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Mourão",
-"uf": "PR",
-"data": "2026-12-18",
-"setores": [
-"Assistência social"
-],
-"trecho": "Campo Mourão e terá como critérios: I - Criança nascida que pertença a família, preferencialmente com renda familiar mensal per capita igual ou inferior 1/4 (um quarto) do salário mínimo; II - Família advinda de situações de vulnerabilidade temporária, com primazia ao público prioritário da Assistência Social, conforme Resolução CIT nº 01/2013 e Resolução CNAS nº 01/2023; III - Família que tenha sido diretamente atingida por situação de emergência ou calamidade pública reconhecida pelo Poder Público competente. § 1º A Secretaria Municipal de Assistência Social, através dos serviços da Política Municipal de Assistência Social, seguirá os seguintes procedimentos para a concessão do benefício: I - Preenchimento de cadastro socioeconômico junto à família da criança nascida, em território de abrangência da moradia da família; Orgão Oficial Eletrônico - 1926 Campo Mourão",
-"link": "https://data.queridodiario.ok.org.br/4104303/2026-12-18/4fdb9ff7b0c657ba25ffaf8931fedf86d6e48325.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Campo Mourão",
-"uf": "PR",
-"data": "2026-12-18",
-"setores": [],
-"trecho": "desde que tenham como domicílio principal o município de Campo Mourão e que atendam aos critérios I e III deste artigo; V - Pessoas em privação de liberdade (em instituição prisional, em regime de semiliberdade) que tenham como domicílio principal o município de Campo Mourão e que atendam aos critérios I e III deste artigo; VI - Pessoas advindas de comunidades tradicionais; VII - Família que tenha sido diretamente atingida por situação de emergência ou calamidade pública reconhecida pelo Poder Público competente. § 1º Para a concessão do referido benefício, deverão ser observados as seguintes regras: I - O requerimento para concessão (Anexo Único deste Decreto) do benefício será preenchido pelo servidor responsável pelo atendimento no Cemitério Municipal, das 7h00 às 18h00, mediante o preenchimento de formulário específico e apresentação obrigatória de comprovante de residência",
 "link": "https://data.queridodiario.ok.org.br/4104303/2026-12-18/4fdb9ff7b0c657ba25ffaf8931fedf86d6e48325.pdf"
 },
 {
@@ -4351,72 +4432,6 @@
 "link": "https://data.queridodiario.ok.org.br/4113700/2026-12-18/ec5c2ff10c244bab9e81245f33aeb1a2c396ee8e.pdf"
 },
 {
-"tipo": "Compra em planejamento",
-"cidade": "Uberaba",
-"uf": "MG",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "análise e arbitramento, efetuados pela Secretaria Municipal de Planejamento. As propostas e ofertas de imóveis apresentadas por Pessoas Físicas ou Jurídicas, com o intuito de pleitear o preenchimento e solução das finalidades indicadas neste Convite para a Reunião de Pesquisa Mercadológica de Locação de Imóvel - Nº 006/2026, poderão subsidiar a elaboração do 40 Porta-voz nº 3074 - Uberaba, 17 de Dezembro de 2026 3 Estudo Técnico Preliminar (ETP) e o Termo de Referência (TR) de locação de imóveis no processo licitatório a ser seguido neste certame. A avaliação dos imóveis será efetivada pela equipe técnica da Diretoria de Atenção Psicossocial, por meio do gestor e fiscal de contrato, assim discriminados: 1. Gestor: Sérgio Henrique Marçal - Matrícula: 40.759-3. 2. Gestor Substituto: Marcela Sabino de Castro – Matrícula: 57.794-4. 3. Fiscal: Dayane Cristina",
-"link": "https://data.queridodiario.ok.org.br/3170107/2026-12-17/440e40d8128ec8fee41165bf38ad19a02a8fee3a.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Uberaba",
-"uf": "MG",
-"data": "2026-12-17",
-"setores": [
-"Obras",
-"Limpeza e meio ambiente"
-],
-"trecho": "(corte, recorte, trituração de galhos e destinação final dos resíduos) de indivíduos arbóreos do Município, em atendimento à Secretaria de Serviços Urbanos e Obras - SESURB, mediante as condições estabelecidas no Contrato, no Edital e seus Anexos, que fazem partes integrantes do instrumento, independentemente de transcrição. Os serviços, objeto da contratação, são caracterizados como serviços comuns, conforme justificativa constante do Estudo Técnico Preliminar que segue anexo ao processo licitatório. DO PRAZO: O contrato terá vigência de 12 (doze) meses, contados a partir da última assinatura eletrônica das partes credenciadas, podendo ser prorrogado, na forma dos artigos 106 e 107 da Lei nº 14.133/2021. DO VALOR: O valor estimado para a prestação de serviços objeto do contrato é de R$ 3.047.696,29 (três milhões e quarenta e sete mil e seiscentos e noventa e seis reais e vinte e nove centavos)",
-"link": "https://data.queridodiario.ok.org.br/3170107/2026-12-17/440e40d8128ec8fee41165bf38ad19a02a8fee3a.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Vinhedo",
-"uf": "SP",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "Secretaria não explicitou os fundamentos de sua conclusão sobre a aptidão da licitante. Alega, ainda, que a Ata de Registro de Preços nº 105125/2026, do Município de Jacareí, e a NF-e nº 1.655, emitida como simples remessa, seriam insuficientes para comprovar a execução satisfatória de serviços semelhantes. A recorrente também aponta divergência entre o Termo de Referência, que faz menção a folhas A4 impressas frente e verso, e o Estudo Técnico Preliminar, que utiliza o termo “cópias”. Pede, assim, que se esclareça se a unidade de medição corresponde à folha física ou à face impressa e que se verifique se o mesmo critério foi adotado no orçamento estimado e na proposta. Aduz, por fim, que o Certificado de Regularidade do FGTS apresentado venceu em 27/11/2026, antes da sessão de 04/12/2026, e requer a verificação da regularização no prazo aplicável às microempresas e empresas",
-"link": "https://data.queridodiario.ok.org.br/3556701/2026-12-17/78de43b5cfb6f9c1a048876f5ac921b268a467bd.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Vinhedo",
-"uf": "SP",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "complementar e devem ser apreciados em conjunto com os atestados, limitando-se a comprovar as informações que deles constam. Diante da compatibilidade dos serviços atestados com as características do objeto licitado, não merece prosperar a insurgência da recorrente quanto à qualificação técnica. DA UNIDADE DE MEDIÇÃO A recorrente questiona se a unidade de medição corresponde à folha A4 ou a cada face impressa, pois o Estudo Técnico Preliminar utiliza o termo “cópias”. O item 1 do Termo de Referência e o Anexo VII do edital, que contém o modelo de proposta, adotam a mesma descrição e os mesmos quantitativos. A Quinta-feira, 17 de Dezembro de 2026 | ANO 11 Edição 2721 - Extra | Distribuição gratuita Boletim Municipal do Município de Vinhedo/SP https://www.vinhedo.sp.gov.br/diario-oficial/2801/ 10 Prefeitura Municipal de Vinhedo ESTADO DE SÃO PAULO",
-"link": "https://data.queridodiario.ok.org.br/3556701/2026-12-17/78de43b5cfb6f9c1a048876f5ac921b268a467bd.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Rio de Janeiro",
-"uf": "RJ",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "ou instituições com reconhecida capacidade técnica, observada a legislação aplicável. § 4º Os profissionais contratados deverão firmar termo de confidencialidade e abster-se de atividades que possam configurar conflito de interesse. Art. 10. O processo de diálogo competitivo será instruído com estudo técnico preliminar simplificado, que deverá conter: I - descrição da necessidade da contratação e do interesse público envolvido; e II - justificativa para a adoção do diálogo competitivo, nos termos do art. 6º ; § 1º Na fase preparatória da abertura da competição o estudo técnico preliminar deverá ser complementado con- forme disposto no art. 44. § 2º A descrição da necessidade poderá contemplar, como requisito da solução, a identificação e a seleção de li- nhas de financiamento públicas e privadas aptas a viabilizar a implantação do projeto inovador, inclusive com a previsão de atendimento",
-"link": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Rio de Janeiro",
-"uf": "RJ",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "específicas sobre o sigilo das soluções propostas; b) os procedimentos aplicáveis; c) a forma de remuneração ou premiação do participante ou dos participantes autores da solução ou das solu- ções técnicas selecionadas na fase de diálogo, quando houver; e d) o prazo para encerramento da fase e a possibilidade de prorrogação, observado o disposto no art. 35 deste Decreto. § 1º A estimativa do valor de contratação e sua inclusão no plano de contratações anual será feita após a fase dialógica. § 2º A indicação da dotação orçamentária na fase de qualificação somente será exigida quando a contratação im- plicar dispêndio de recursos da própria Administração. Art. 12. Os requisitos de habilitação exigidos para a participação na fase de diálogo serão objetivos, pertinentes e previamente definidos no edital de abertura do diálogo competitivo, vedada a adoção de exigências restritivas que comprometam",
-"link": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf"
-},
-{
-"tipo": "Compra em planejamento",
-"cidade": "Florianópolis",
-"uf": "SC",
-"data": "2026-12-17",
-"setores": [],
-"trecho": "R D O S A V A R IS G U T IE R R E S . Página: 1104 Peça do processo/documento PMF I 00048979/2026, materializada por: F.G.D.S em 17/12/2026 15:15 CPF: ***.643.769-** Secretaria Municipal de Licitações, Contratos e Parcerias Edição nº. 4325 de 17/12/2026, pág. 256 Publicação Nº 9139596 - CHAMADA PÚBLICA N. 177.000/SMLCP/2026 ​ANEXO VIII – TERMO DE REFERÊNCIA E ESTUDO TÉCNICO PRELIMINAR​ ​Integram​​este​​Edital,​​em​​documentos​​apartados,​​o​​Termo​​de​​Referência​​e​​o​​Estudo​​Técnico​ ​Preliminar​ ​do​ ​Processo​ ​PMF​ ​I​ ​00048979/2026,​ ​com​ ​as​ ​especificações​ ​integrais​ ​dos​ ​39​ ​itens,​ ​quantitativos,​ ​unidades​ ​educativas,​ ​guias​ ​de​ ​remessa​ ​e​ ​reposição​ ​e​​condições​​de​ ​execução.​​Os​​modelos​​de​​projeto​​de​​venda​​e​​declarações​​dos​​Anexos​​II​​a​​VI​​deste​​Edital​ ​aplicam-​​se ao procedimento.​ ​floripa​​.sc.gov.br​ ​23​​de​​23​ P",
-"link": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.pdf"
-},
-{
 "tipo": "Emergência",
 "cidade": "Jeremoabo",
 "uf": "BA",
@@ -4558,6 +4573,72 @@
 ],
 "trecho": "transferências da União ou do Estado, de convênios, de emendas parlamentares ou de operações de crédito, quando a sua não realização puder acarretar a devolução dos recursos ou o descumprimento do respectivo instrumento; IV – com coleta de resíduos, limpeza urbana, iluminação pública e Defesa Civil; V – com o serviço da dívida, precatórios, requisições de pequeno valor e o cumprimento de decisões judiciais; VI – destinadas a atender situação de emergência ou calamidade pública, ou a evitar dano ao patrimônio público ou risco à saúde e à segurança das pessoas. Parágrafo único: O enquadramento em qualquer das hipóteses deste artigo será justificado por escrito pelo titular da unidade requisitante, com juntada ao respectivo processo. Itobi/SP - Quinta-feira, 17 de Dezembro de 2026 | Edição Nº 1464 | Página 2 Diário Oficial do Município de Itobi/SP https://www",
 "link": "https://data.queridodiario.ok.org.br/3523800/2026-12-17/8a55e9e45a1ca5c9422cd5c515c1587c54ad3e97.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Uberaba",
+"uf": "MG",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "análise e arbitramento, efetuados pela Secretaria Municipal de Planejamento. As propostas e ofertas de imóveis apresentadas por Pessoas Físicas ou Jurídicas, com o intuito de pleitear o preenchimento e solução das finalidades indicadas neste Convite para a Reunião de Pesquisa Mercadológica de Locação de Imóvel - Nº 006/2026, poderão subsidiar a elaboração do 40 Porta-voz nº 3074 - Uberaba, 17 de Dezembro de 2026 3 Estudo Técnico Preliminar (ETP) e o Termo de Referência (TR) de locação de imóveis no processo licitatório a ser seguido neste certame. A avaliação dos imóveis será efetivada pela equipe técnica da Diretoria de Atenção Psicossocial, por meio do gestor e fiscal de contrato, assim discriminados: 1. Gestor: Sérgio Henrique Marçal - Matrícula: 40.759-3. 2. Gestor Substituto: Marcela Sabino de Castro – Matrícula: 57.794-4. 3. Fiscal: Dayane Cristina",
+"link": "https://data.queridodiario.ok.org.br/3170107/2026-12-17/440e40d8128ec8fee41165bf38ad19a02a8fee3a.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Uberaba",
+"uf": "MG",
+"data": "2026-12-17",
+"setores": [
+"Obras",
+"Limpeza e meio ambiente"
+],
+"trecho": "(corte, recorte, trituração de galhos e destinação final dos resíduos) de indivíduos arbóreos do Município, em atendimento à Secretaria de Serviços Urbanos e Obras - SESURB, mediante as condições estabelecidas no Contrato, no Edital e seus Anexos, que fazem partes integrantes do instrumento, independentemente de transcrição. Os serviços, objeto da contratação, são caracterizados como serviços comuns, conforme justificativa constante do Estudo Técnico Preliminar que segue anexo ao processo licitatório. DO PRAZO: O contrato terá vigência de 12 (doze) meses, contados a partir da última assinatura eletrônica das partes credenciadas, podendo ser prorrogado, na forma dos artigos 106 e 107 da Lei nº 14.133/2021. DO VALOR: O valor estimado para a prestação de serviços objeto do contrato é de R$ 3.047.696,29 (três milhões e quarenta e sete mil e seiscentos e noventa e seis reais e vinte e nove centavos)",
+"link": "https://data.queridodiario.ok.org.br/3170107/2026-12-17/440e40d8128ec8fee41165bf38ad19a02a8fee3a.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Vinhedo",
+"uf": "SP",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "Secretaria não explicitou os fundamentos de sua conclusão sobre a aptidão da licitante. Alega, ainda, que a Ata de Registro de Preços nº 105125/2026, do Município de Jacareí, e a NF-e nº 1.655, emitida como simples remessa, seriam insuficientes para comprovar a execução satisfatória de serviços semelhantes. A recorrente também aponta divergência entre o Termo de Referência, que faz menção a folhas A4 impressas frente e verso, e o Estudo Técnico Preliminar, que utiliza o termo “cópias”. Pede, assim, que se esclareça se a unidade de medição corresponde à folha física ou à face impressa e que se verifique se o mesmo critério foi adotado no orçamento estimado e na proposta. Aduz, por fim, que o Certificado de Regularidade do FGTS apresentado venceu em 27/11/2026, antes da sessão de 04/12/2026, e requer a verificação da regularização no prazo aplicável às microempresas e empresas",
+"link": "https://data.queridodiario.ok.org.br/3556701/2026-12-17/78de43b5cfb6f9c1a048876f5ac921b268a467bd.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Vinhedo",
+"uf": "SP",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "complementar e devem ser apreciados em conjunto com os atestados, limitando-se a comprovar as informações que deles constam. Diante da compatibilidade dos serviços atestados com as características do objeto licitado, não merece prosperar a insurgência da recorrente quanto à qualificação técnica. DA UNIDADE DE MEDIÇÃO A recorrente questiona se a unidade de medição corresponde à folha A4 ou a cada face impressa, pois o Estudo Técnico Preliminar utiliza o termo “cópias”. O item 1 do Termo de Referência e o Anexo VII do edital, que contém o modelo de proposta, adotam a mesma descrição e os mesmos quantitativos. A Quinta-feira, 17 de Dezembro de 2026 | ANO 11 Edição 2721 - Extra | Distribuição gratuita Boletim Municipal do Município de Vinhedo/SP https://www.vinhedo.sp.gov.br/diario-oficial/2801/ 10 Prefeitura Municipal de Vinhedo ESTADO DE SÃO PAULO",
+"link": "https://data.queridodiario.ok.org.br/3556701/2026-12-17/78de43b5cfb6f9c1a048876f5ac921b268a467bd.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Rio de Janeiro",
+"uf": "RJ",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "ou instituições com reconhecida capacidade técnica, observada a legislação aplicável. § 4º Os profissionais contratados deverão firmar termo de confidencialidade e abster-se de atividades que possam configurar conflito de interesse. Art. 10. O processo de diálogo competitivo será instruído com estudo técnico preliminar simplificado, que deverá conter: I - descrição da necessidade da contratação e do interesse público envolvido; e II - justificativa para a adoção do diálogo competitivo, nos termos do art. 6º ; § 1º Na fase preparatória da abertura da competição o estudo técnico preliminar deverá ser complementado con- forme disposto no art. 44. § 2º A descrição da necessidade poderá contemplar, como requisito da solução, a identificação e a seleção de li- nhas de financiamento públicas e privadas aptas a viabilizar a implantação do projeto inovador, inclusive com a previsão de atendimento",
+"link": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Rio de Janeiro",
+"uf": "RJ",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "específicas sobre o sigilo das soluções propostas; b) os procedimentos aplicáveis; c) a forma de remuneração ou premiação do participante ou dos participantes autores da solução ou das solu- ções técnicas selecionadas na fase de diálogo, quando houver; e d) o prazo para encerramento da fase e a possibilidade de prorrogação, observado o disposto no art. 35 deste Decreto. § 1º A estimativa do valor de contratação e sua inclusão no plano de contratações anual será feita após a fase dialógica. § 2º A indicação da dotação orçamentária na fase de qualificação somente será exigida quando a contratação im- plicar dispêndio de recursos da própria Administração. Art. 12. Os requisitos de habilitação exigidos para a participação na fase de diálogo serão objetivos, pertinentes e previamente definidos no edital de abertura do diálogo competitivo, vedada a adoção de exigências restritivas que comprometam",
+"link": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Florianópolis",
+"uf": "SC",
+"data": "2026-12-17",
+"setores": [],
+"trecho": "R D O S A V A R IS G U T IE R R E S . Página: 1104 Peça do processo/documento PMF I 00048979/2026, materializada por: F.G.D.S em 17/12/2026 15:15 CPF: ***.643.769-** Secretaria Municipal de Licitações, Contratos e Parcerias Edição nº. 4325 de 17/12/2026, pág. 256 Publicação Nº 9139596 - CHAMADA PÚBLICA N. 177.000/SMLCP/2026 ​ANEXO VIII – TERMO DE REFERÊNCIA E ESTUDO TÉCNICO PRELIMINAR​ ​Integram​​este​​Edital,​​em​​documentos​​apartados,​​o​​Termo​​de​​Referência​​e​​o​​Estudo​​Técnico​ ​Preliminar​ ​do​ ​Processo​ ​PMF​ ​I​ ​00048979/2026,​ ​com​ ​as​ ​especificações​ ​integrais​ ​dos​ ​39​ ​itens,​ ​quantitativos,​ ​unidades​ ​educativas,​ ​guias​ ​de​ ​remessa​ ​e​ ​reposição​ ​e​​condições​​de​ ​execução.​​Os​​modelos​​de​​projeto​​de​​venda​​e​​declarações​​dos​​Anexos​​II​​a​​VI​​deste​​Edital​ ​aplicam-​​se ao procedimento.​ ​floripa​​.sc.gov.br​ ​23​​de​​23​ P",
+"link": "https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.pdf"
 },
 {
 "tipo": "Verba liberada",
@@ -6131,6 +6212,53 @@
 "link": "https://data.queridodiario.ok.org.br/4110508/2026-12-17/3e4f6046f9fd6521c882cddda2046670162a6a6f.pdf"
 },
 {
+"tipo": "Emergência",
+"cidade": "Banzaê",
+"uf": "BA",
+"data": "2026-12-16",
+"setores": [
+"Assistência social"
+],
+"trecho": "Fundo Nacional de Assistência Social – FNAS; VII – Manter a documentação comprobatória das despesas, os registros das atividades realizadas e demais documentos pertinentes, pelo prazo estabelecido no Termo de Aceite; VIII – Alimentar e manter atualizadas as bases de dados dos sistemas de informação e monitoramento da Rede SUAS. Art. 3º A gestão municipal deverá assegurar a execução do serviço durante o período de resposta à situação de emergência ou calamidade pública, promovendo a gradativa Edição 5.899 | Ano 20 16 de dezembro de 2026 Página 69 Certificação Digital: 1PXMAFUN-VBBARVBR-PN4ZF0AI-OZ6KBQ9P Versão eletrônica disponível em: https://banzae.ba.gov.br Conselho Municipal de Assistência Social Avenida Emancipação, s/nº, Centro, Banzaê-BA, CEP: 48405-000 E-mail: cmasbanzae139@gmail.com Página 3 de 3 desmobilização das ações emergenciais, sem prejuízo à",
+"link": "https://data.queridodiario.ok.org.br/2902658/2026-12-16/b1fe2542a2936941c4221816d6e7471afc341d7a.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Banzaê",
+"uf": "BA",
+"data": "2026-12-16",
+"setores": [],
+"trecho": "serviço e a aplicação dos recursos provenientes do cofinanciamento federal, observadas suas competências legais. Art. 5º O Termo de Aceite terá vigência de 05 (cinco) anos, contados a partir da assinatura pelas partes competentes, conforme estabelecido no próprio instrumento, ficando a solicitação do cofinanciamento federal condicionada ao atendimento dos requisitos legais, especialmente ao reconhecimento federal da situação de emergência ou estado de calamidade pública pelo Ministério da Integração e do Desenvolvimento Regional – MIDR. Art. 6º Esta Resolução entra em vigor na data de sua publicação. Banzaê-BA, 11 de dezembro de 2026. Edição 5.899 | Ano 20 16 de dezembro de 2026 Página 70 Certificação Digital: 1PXMAFUN-VBBARVBR-PN4ZF0AI-OZ6KBQ9P Versão eletrônica disponível em: https://banzae.ba.gov.br CONTRATO 14-12 - PRIMEIROS CONTRATOS DO PE 16-2026 - ESPACO E",
+"link": "https://data.queridodiario.ok.org.br/2902658/2026-12-16/b1fe2542a2936941c4221816d6e7471afc341d7a.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Guaraniaçu",
+"uf": "PR",
+"data": "2026-12-16",
+"setores": [],
+"trecho": "Eletronicamente com Certificado Padrão ICP- Brasil e Protocolado com Carimbo de Tempo SCT de acordo com a Medida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil Arquivo Assinado Digitalmente por Prefeitura de Guaraniaçu/PR A Prefeitura Municipal de Guaraniaçu da garantia da autenticidade deste documento, desde que visualizado através de http://www.guaraniacu.pr.gov.br no link Diário Oficial. da decretação de situação de emergência ou estado de calamidade pública, desde que devidamente comprovadas a situação de risco habitacional e a impossibilidade de permanência segura na residência. § 6º Nas situações em que a residência esteja localizada em área de risco permanente ou em local considerado tecnicamente inadequado para habitação, o auxílio-aluguel social poderá ser mantido enquanto persistirem as condições que justificaram sua concessão, observado o prazo previsto nesta",
+"link": "https://data.queridodiario.ok.org.br/4109302/2026-12-16/95f0a42a9e01f84959f90a15bd73a39d85d2ac85.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Adustina",
+"uf": "BA",
+"data": "2026-12-16",
+"setores": [],
+"trecho": "conjunto de ações de prevenção, mitigação, preparação, resposta e recuperação destinadas a evitar ou reduzir riscos e danos decorrentes de desastres; II – desastre: resultado de evento adverso, natural, tecnológico ou de origem antrópica, sobre cenário vulnerável, que cause danos humanos, materiais ou ambientais e prejuízos econômicos ou sociais; III – situação de emergência: situação anormal provocada por desastre que implique comprometimento parcial da capacidade de resposta do Poder Público; IV – estado de calamidade pública: situação anormal provocada por desastre que implique comprometimento substancial da capacidade de resposta do Poder Público; V – plano de contingência: documento que estabelece procedimentos, responsabilidades, recursos e medidas a serem adotados antes, durante e depois de determinada emergência ou desastre; VI – área de risco: área suscetível à ocorrência",
+"link": "https://data.queridodiario.ok.org.br/2900355/2026-12-16/4dc5683614a252e6019a09fb4d69d43a47d4eaf1.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Adustina",
+"uf": "BA",
+"data": "2026-12-16",
+"setores": [],
+"trecho": "articulação com os órgãos competentes, as ações de resposta, assistência, restabelecimento de serviços essenciais e recuperação; X – realizar ou solicitar vistorias técnicas e avaliações de danos e prejuízos, com apoio dos órgãos competentes; XI – manter atualizadas as informações nos sistemas oficiais de informação de desastres, inclusive o S2ID, quando cabível; XII – propor ao Chefe do Poder Executivo a decretação de situação de emergência ou estado de calamidade pública, mediante avaliação técnica e documentação pertinente; XIII – acompanhar a aplicação dos recursos do FUNDEC, sem prejuízo das competências do gestor, da contabilidade, do controle interno e dos órgãos de controle; XIV – estimular a criação e o funcionamento de núcleos comunitários de proteção e defesa civil; XV – convocar representantes dos órgãos integrantes do SMPDC para reuniões, vistorias, capacitações e operações;",
+"link": "https://data.queridodiario.ok.org.br/2900355/2026-12-16/4dc5683614a252e6019a09fb4d69d43a47d4eaf1.pdf"
+},
+{
 "tipo": "Compra em planejamento",
 "cidade": "Nossa Senhora das Dores",
 "uf": "SE",
@@ -6300,53 +6428,6 @@
 "setores": [],
 "trecho": "andamento em 16 de outubro de 2026 manterão os parâmetros de duração do trabalho e de repouso semanal remunerado previstos no respectivo edital, observado o § 1º do art. 1º. § 2º As licitações com edital publicado após 16 de outubro de 2026 que não observem a duração do trabalho e o repouso semanal remunerado previstos na Emenda Constitucional nº 141, de 2026, serão restituídas à unidade responsável para revisão do orçamento estimado, do estudo técnico preliminar, do termo de referência e dos demais documentos da contratação. § 3º Nos contratos decorrentes de licitações cujo edital tenha exigido a formulação das propostas com base na Emenda Constitucional nº 141, de 2026, a Emenda não constitui fato superveniente para fins de recomposição do equilíbrio econômico- financeiro, e eventual acréscimo de postos será tratado como acréscimo quantitativo, sujeito aos limites do art. 125 da Lei Federal",
 "link": "https://data.queridodiario.ok.org.br/4106902/2026-12-16/4c8303da021f0c1a60654d9d5ff0e2676b5b62f4.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Banzaê",
-"uf": "BA",
-"data": "2026-12-16",
-"setores": [
-"Assistência social"
-],
-"trecho": "Fundo Nacional de Assistência Social – FNAS; VII – Manter a documentação comprobatória das despesas, os registros das atividades realizadas e demais documentos pertinentes, pelo prazo estabelecido no Termo de Aceite; VIII – Alimentar e manter atualizadas as bases de dados dos sistemas de informação e monitoramento da Rede SUAS. Art. 3º A gestão municipal deverá assegurar a execução do serviço durante o período de resposta à situação de emergência ou calamidade pública, promovendo a gradativa Edição 5.899 | Ano 20 16 de dezembro de 2026 Página 69 Certificação Digital: 1PXMAFUN-VBBARVBR-PN4ZF0AI-OZ6KBQ9P Versão eletrônica disponível em: https://banzae.ba.gov.br Conselho Municipal de Assistência Social Avenida Emancipação, s/nº, Centro, Banzaê-BA, CEP: 48405-000 E-mail: cmasbanzae139@gmail.com Página 3 de 3 desmobilização das ações emergenciais, sem prejuízo à",
-"link": "https://data.queridodiario.ok.org.br/2902658/2026-12-16/b1fe2542a2936941c4221816d6e7471afc341d7a.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Banzaê",
-"uf": "BA",
-"data": "2026-12-16",
-"setores": [],
-"trecho": "serviço e a aplicação dos recursos provenientes do cofinanciamento federal, observadas suas competências legais. Art. 5º O Termo de Aceite terá vigência de 05 (cinco) anos, contados a partir da assinatura pelas partes competentes, conforme estabelecido no próprio instrumento, ficando a solicitação do cofinanciamento federal condicionada ao atendimento dos requisitos legais, especialmente ao reconhecimento federal da situação de emergência ou estado de calamidade pública pelo Ministério da Integração e do Desenvolvimento Regional – MIDR. Art. 6º Esta Resolução entra em vigor na data de sua publicação. Banzaê-BA, 11 de dezembro de 2026. Edição 5.899 | Ano 20 16 de dezembro de 2026 Página 70 Certificação Digital: 1PXMAFUN-VBBARVBR-PN4ZF0AI-OZ6KBQ9P Versão eletrônica disponível em: https://banzae.ba.gov.br CONTRATO 14-12 - PRIMEIROS CONTRATOS DO PE 16-2026 - ESPACO E",
-"link": "https://data.queridodiario.ok.org.br/2902658/2026-12-16/b1fe2542a2936941c4221816d6e7471afc341d7a.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Guaraniaçu",
-"uf": "PR",
-"data": "2026-12-16",
-"setores": [],
-"trecho": "Eletronicamente com Certificado Padrão ICP- Brasil e Protocolado com Carimbo de Tempo SCT de acordo com a Medida Provisória 2200-2 do Art. 10º de 24.08.01 da ICP-Brasil Arquivo Assinado Digitalmente por Prefeitura de Guaraniaçu/PR A Prefeitura Municipal de Guaraniaçu da garantia da autenticidade deste documento, desde que visualizado através de http://www.guaraniacu.pr.gov.br no link Diário Oficial. da decretação de situação de emergência ou estado de calamidade pública, desde que devidamente comprovadas a situação de risco habitacional e a impossibilidade de permanência segura na residência. § 6º Nas situações em que a residência esteja localizada em área de risco permanente ou em local considerado tecnicamente inadequado para habitação, o auxílio-aluguel social poderá ser mantido enquanto persistirem as condições que justificaram sua concessão, observado o prazo previsto nesta",
-"link": "https://data.queridodiario.ok.org.br/4109302/2026-12-16/95f0a42a9e01f84959f90a15bd73a39d85d2ac85.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Adustina",
-"uf": "BA",
-"data": "2026-12-16",
-"setores": [],
-"trecho": "conjunto de ações de prevenção, mitigação, preparação, resposta e recuperação destinadas a evitar ou reduzir riscos e danos decorrentes de desastres; II – desastre: resultado de evento adverso, natural, tecnológico ou de origem antrópica, sobre cenário vulnerável, que cause danos humanos, materiais ou ambientais e prejuízos econômicos ou sociais; III – situação de emergência: situação anormal provocada por desastre que implique comprometimento parcial da capacidade de resposta do Poder Público; IV – estado de calamidade pública: situação anormal provocada por desastre que implique comprometimento substancial da capacidade de resposta do Poder Público; V – plano de contingência: documento que estabelece procedimentos, responsabilidades, recursos e medidas a serem adotados antes, durante e depois de determinada emergência ou desastre; VI – área de risco: área suscetível à ocorrência",
-"link": "https://data.queridodiario.ok.org.br/2900355/2026-12-16/4dc5683614a252e6019a09fb4d69d43a47d4eaf1.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Adustina",
-"uf": "BA",
-"data": "2026-12-16",
-"setores": [],
-"trecho": "articulação com os órgãos competentes, as ações de resposta, assistência, restabelecimento de serviços essenciais e recuperação; X – realizar ou solicitar vistorias técnicas e avaliações de danos e prejuízos, com apoio dos órgãos competentes; XI – manter atualizadas as informações nos sistemas oficiais de informação de desastres, inclusive o S2ID, quando cabível; XII – propor ao Chefe do Poder Executivo a decretação de situação de emergência ou estado de calamidade pública, mediante avaliação técnica e documentação pertinente; XIII – acompanhar a aplicação dos recursos do FUNDEC, sem prejuízo das competências do gestor, da contabilidade, do controle interno e dos órgãos de controle; XIV – estimular a criação e o funcionamento de núcleos comunitários de proteção e defesa civil; XV – convocar representantes dos órgãos integrantes do SMPDC para reuniões, vistorias, capacitações e operações;",
-"link": "https://data.queridodiario.ok.org.br/2900355/2026-12-16/4dc5683614a252e6019a09fb4d69d43a47d4eaf1.pdf"
 },
 {
 "tipo": "Convênio ou emenda",
@@ -7353,6 +7434,71 @@
 "link": "https://data.queridodiario.ok.org.br/4113700/2026-12-16/7e36d601d49916413d1cc5fe8b4197191d3fe5cb.pdf"
 },
 {
+"tipo": "Emergência",
+"cidade": "Monte Santo",
+"uf": "BA",
+"data": "2026-12-15",
+"setores": [],
+"trecho": ". . Certificação Digital: MINHV8T7-RTTZ4K38-N0ZE3KPK-E6MKZVZW Versão eletrônica disponível em: http://www.montesanto.ba.gov.br/ PREFEITURA MUNICIPAL DE MONTE SANTO ESTADO DA BAHIA GABINETE DA PREFEITA _____________________________________________________________________________ Praça Professor Salgado, s/n, Centro, CEP 48800-000, Monte Santo - Bahia CNPJ: 13.698.766/0001-33 DECRETO Nº 1.037/2026 “Declara Situação de Emergência no município de Monte Santo, Bahia, atingido pela Estiagem, COBRADE 1.4.1.1.0, e dá outras providências.”. A Prefeita Municipal de Monte Santo, Estado da Bahia, no uso de suas atribuições legais que lhe são conferidas pela Lei Orgânica do Município, e em conformidade com Art. 5º, inciso II e Art. 4º caput da PORTARIA N° 260, DE 02 DE FEVEREIRO DE 2022, art. 8º, inciso VI da Lei 12.608/2012, e a PORTARIA GM/MS Nº 888, DE",
+"link": "https://data.queridodiario.ok.org.br/2921500/2026-12-15/fda7037a8a5a5290ef744c8a66fb544008c09b2b.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Monte Santo",
+"uf": "BA",
+"data": "2026-12-15",
+"setores": [
+"Limpeza e meio ambiente"
+],
+"trecho": "população rural, desprovida de abastecimento de água potável, bem como aos animais além de tornar a terra improdutiva. CONSIDERANDO que a COMDEC – Coordenadoria de Defesa Civil em conjunto com a Secretaria Municipal de Agricultura, Meio Ambiente e Recursos Hídricos, fez a avaliação do cenário de destruição ocasionado pela Estiagem e emitiu opinativo pela necessidade de resposta imediata, para o que necessário se faz à decretação de situação de emergência. Edição 3.986 | Ano 16 15 de dezembro de 2026 Página 3 DECRETO Certificação Digital: MINHV8T7-RTTZ4K38-N0ZE3KPK-E6MKZVZW Versão eletrônica disponível em: http://www.montesanto.ba.gov.br/ PREFEITURA MUNICIPAL DE MONTE SANTO ESTADO DA BAHIA GABINETE DA PREFEITA _____________________________________________________________________________ Praça Professor Salgado, s/n, Centro, CEP 48800-000, Monte Santo - Bahia CNPJ:",
+"link": "https://data.queridodiario.ok.org.br/2921500/2026-12-15/fda7037a8a5a5290ef744c8a66fb544008c09b2b.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Sapucaia",
+"uf": "RJ",
+"data": "2026-12-15",
+"setores": [
+"Saúde"
+],
+"trecho": "passa ativamente. Ex.: serpentes, aranhas, escorpiões, abelhas, arraias.  COES - Centro de Operações de Emergências em Saúde - Grupo Multidisciplinar e Inter setorial, constituído por Portaria do Secretário de Estado da Saúde, destinado a integrar as ações e serviços de saúde para atuação em situações de emergência e estado de calamidade pública, com o objetivo precípuo de elaborar planos de preparação e resposta do setor saúde, por tipologia de desastre, contemplando todas as áreas de SES, em consonância com as diretrizes do SUS.  Estado de Calamidade Pública - Situação anormal decretada em razão de desastre, que provoca alteração intensa e grave das condições de normalidade de um determinado município ou região, comprometendo substancialmente sua capacidade de resposta em razão da magnitude dos danos, requerendo auxílio direto e imediato do estado ou da União para as ações",
+"link": "https://data.queridodiario.ok.org.br/3305406/2026-12-15/81f0711e51c51858d8a171edb9dfdbb3695d0e4d.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Sapucaia",
+"uf": "RJ",
+"data": "2026-12-15",
+"setores": [
+"Saúde"
+],
+"trecho": "Tratamento de Riscos, que visam a redução do risco, o manejo da emergência e a reabilitação dos cenários atingidos pelos acidentes com produtos perigosos.  QBRN - Agentes Químicos, Biológicos, Radiológicos e Nucleares representados pelos produtos inflamáveis, explosivos, contaminantes, corrosivos, tóxicos, radioativos e outros, que podem, em caso de acidentes, transformar-se rapidamente em graves emergências em saúde pública.  Situação de Emergência - Situação anormal, decretada em razão de desastre, que embora não excedendo a capacidade inicial de resposta de um município ou região atingida, requer auxílio complementar do estado ou da União para as ações de socorro e de recuperação.  Ameaças – São fatos ou situações com potencialidade de causar danos e prejuízos, caso ocorram. As ameaças podem ser representadas por fontes estacionárias emissoras de efluentes tóxicos sólidos",
+"link": "https://data.queridodiario.ok.org.br/3305406/2026-12-15/81f0711e51c51858d8a171edb9dfdbb3695d0e4d.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Londrina",
+"uf": "PR",
+"data": "2026-12-15",
+"setores": [
+"Saúde",
+"Veículos e transporte"
+],
+"trecho": "P/ TRANSPORTE MEDICAMENTOS – AUTOMÁTICO – Código Equiplano 43150, do Pregão em epígrafe e de todos os atos e procedimentos dele oriundos. A justificativa se pauta na manifestação da Unidade Demandante – Autarquia Municipal de Saúde – AMS, por meio do Despacho Administrativo 37230 (SEI nº 20026468), considerando a publicação do Decreto Municipal nº 1.520, de 10 de dezembro de 2026, no Jornal Oficial do Município nº 5939, que declarou Situação de Emergência no âmbito da Rede Municipal de Saúde de Londrina, em decorrência do incêndio ocorrido na Central de Abastecimento Farmacêutico – CAF. A Unidade Demandante informou que o referido acontecimento ocasionou a destruição dos estoques de medicamentos, materiais médico- hospitalares e demais insumos destinados ao atendimento da população, exigindo a readequação das prioridades e dos investimentos da Autarquia Municipal de Saúde, com vistas",
+"link": "https://data.queridodiario.ok.org.br/4113700/2026-12-15/dfa82b9f137c6efc9c8ceb238d4bc378ff87b93a.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Paranhos",
+"uf": "MS",
+"data": "2026-12-15",
+"setores": [
+"Veículos e transporte"
+],
+"trecho": "nos seguintes termos: PROCESSO Nº: 219/2026 MODALIDADE/Nº: DISPENSA Nº 107/2026 OBJETO: Aquisição emergencial de óleo diesel, destinado ao abastecimento da frota de veículos, máquinas e equipamentos pertencentes ao Município de Paranhos/MS, visando atender às demandas dos serviços públ icos essenciais e às ações necessárias ao enfrentamento das consequências das fortes chuvas que atingiram o Município, em razão da situação de emergência decretada por meio do Decreto Municipal nº 161/2026. Vencedor(es): KR PETROLEO LTDA (CNPJ : 18.153.393/0001-39), pelo valor total de R$ 78.000,00 (setenta e oito mil reais). Paranhos/MS, 15 de dezembro de 2026. Heliomar Klabunde Prefeito Municipal ........................................................................................................... Conselhos Municipais Conselhos Municipais Conselho Municipal dos Direitos",
+"link": "https://data.queridodiario.ok.org.br/5006358/2026-12-15/6fd2b9737a29aa62796f0fdce926b82be907e5ae.pdf"
+},
+{
 "tipo": "Compra em planejamento",
 "cidade": "Itabaianinha",
 "uf": "SE",
@@ -7589,71 +7735,6 @@
 "setores": [],
 "trecho": "Diário Oficial do Município Edição Nº 1386 ­ Ordinária Estrela ­ Rio Grande do Sul, 15 de Dezembro de 2026 CÂMARA MUNICIPAL DE VEREADORES DE ESTRELA Câmara Municipal de Estrela Resolução Resolução 9/2026, de 15/12/2026 Dispõe sobre o Plano de Contratações Anual – PCA da Câmara Municipal de Estrela para o exercício de 2027, nos termos da Lei Federal nº 14.133/2021, e dá outras providências. Resolução Plenária Nº 09.2026.pdf Anexo Resolução Plenária Nº 09.2026 anexo.pdf MUNICIPIO DE ESTRELA Administração Decreto Decreto 244/2026, de 15/12/2026 Abre Crédito Transp. Incremento no Orçamento 2026, Lei Municipal nº 8.316, de 15 de dezembro de 2025, no valor de R$ 80.000,00 (oitenta mil reais). Decreto n° 244.pdf Decreto 245/2026, de 15/12/2026 Abre Crédito Suplementar no Orçamento 2026, Lei Municipal nº 8.316, de 15 de dezembro de 2025, no valor de R$ 483.867,62 (quatrocentos e oitenta e três mil",
 "link": "https://data.queridodiario.ok.org.br/4307807/2026-12-15/9b51f283f3a132a7fc48b9aa9ff5ab3a0e9b9294.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Monte Santo",
-"uf": "BA",
-"data": "2026-12-15",
-"setores": [],
-"trecho": ". . Certificação Digital: MINHV8T7-RTTZ4K38-N0ZE3KPK-E6MKZVZW Versão eletrônica disponível em: http://www.montesanto.ba.gov.br/ PREFEITURA MUNICIPAL DE MONTE SANTO ESTADO DA BAHIA GABINETE DA PREFEITA _____________________________________________________________________________ Praça Professor Salgado, s/n, Centro, CEP 48800-000, Monte Santo - Bahia CNPJ: 13.698.766/0001-33 DECRETO Nº 1.037/2026 “Declara Situação de Emergência no município de Monte Santo, Bahia, atingido pela Estiagem, COBRADE 1.4.1.1.0, e dá outras providências.”. A Prefeita Municipal de Monte Santo, Estado da Bahia, no uso de suas atribuições legais que lhe são conferidas pela Lei Orgânica do Município, e em conformidade com Art. 5º, inciso II e Art. 4º caput da PORTARIA N° 260, DE 02 DE FEVEREIRO DE 2022, art. 8º, inciso VI da Lei 12.608/2012, e a PORTARIA GM/MS Nº 888, DE",
-"link": "https://data.queridodiario.ok.org.br/2921500/2026-12-15/fda7037a8a5a5290ef744c8a66fb544008c09b2b.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Monte Santo",
-"uf": "BA",
-"data": "2026-12-15",
-"setores": [
-"Limpeza e meio ambiente"
-],
-"trecho": "população rural, desprovida de abastecimento de água potável, bem como aos animais além de tornar a terra improdutiva. CONSIDERANDO que a COMDEC – Coordenadoria de Defesa Civil em conjunto com a Secretaria Municipal de Agricultura, Meio Ambiente e Recursos Hídricos, fez a avaliação do cenário de destruição ocasionado pela Estiagem e emitiu opinativo pela necessidade de resposta imediata, para o que necessário se faz à decretação de situação de emergência. Edição 3.986 | Ano 16 15 de dezembro de 2026 Página 3 DECRETO Certificação Digital: MINHV8T7-RTTZ4K38-N0ZE3KPK-E6MKZVZW Versão eletrônica disponível em: http://www.montesanto.ba.gov.br/ PREFEITURA MUNICIPAL DE MONTE SANTO ESTADO DA BAHIA GABINETE DA PREFEITA _____________________________________________________________________________ Praça Professor Salgado, s/n, Centro, CEP 48800-000, Monte Santo - Bahia CNPJ:",
-"link": "https://data.queridodiario.ok.org.br/2921500/2026-12-15/fda7037a8a5a5290ef744c8a66fb544008c09b2b.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Sapucaia",
-"uf": "RJ",
-"data": "2026-12-15",
-"setores": [
-"Saúde"
-],
-"trecho": "passa ativamente. Ex.: serpentes, aranhas, escorpiões, abelhas, arraias.  COES - Centro de Operações de Emergências em Saúde - Grupo Multidisciplinar e Inter setorial, constituído por Portaria do Secretário de Estado da Saúde, destinado a integrar as ações e serviços de saúde para atuação em situações de emergência e estado de calamidade pública, com o objetivo precípuo de elaborar planos de preparação e resposta do setor saúde, por tipologia de desastre, contemplando todas as áreas de SES, em consonância com as diretrizes do SUS.  Estado de Calamidade Pública - Situação anormal decretada em razão de desastre, que provoca alteração intensa e grave das condições de normalidade de um determinado município ou região, comprometendo substancialmente sua capacidade de resposta em razão da magnitude dos danos, requerendo auxílio direto e imediato do estado ou da União para as ações",
-"link": "https://data.queridodiario.ok.org.br/3305406/2026-12-15/81f0711e51c51858d8a171edb9dfdbb3695d0e4d.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Sapucaia",
-"uf": "RJ",
-"data": "2026-12-15",
-"setores": [
-"Saúde"
-],
-"trecho": "Tratamento de Riscos, que visam a redução do risco, o manejo da emergência e a reabilitação dos cenários atingidos pelos acidentes com produtos perigosos.  QBRN - Agentes Químicos, Biológicos, Radiológicos e Nucleares representados pelos produtos inflamáveis, explosivos, contaminantes, corrosivos, tóxicos, radioativos e outros, que podem, em caso de acidentes, transformar-se rapidamente em graves emergências em saúde pública.  Situação de Emergência - Situação anormal, decretada em razão de desastre, que embora não excedendo a capacidade inicial de resposta de um município ou região atingida, requer auxílio complementar do estado ou da União para as ações de socorro e de recuperação.  Ameaças – São fatos ou situações com potencialidade de causar danos e prejuízos, caso ocorram. As ameaças podem ser representadas por fontes estacionárias emissoras de efluentes tóxicos sólidos",
-"link": "https://data.queridodiario.ok.org.br/3305406/2026-12-15/81f0711e51c51858d8a171edb9dfdbb3695d0e4d.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Londrina",
-"uf": "PR",
-"data": "2026-12-15",
-"setores": [
-"Saúde",
-"Veículos e transporte"
-],
-"trecho": "P/ TRANSPORTE MEDICAMENTOS – AUTOMÁTICO – Código Equiplano 43150, do Pregão em epígrafe e de todos os atos e procedimentos dele oriundos. A justificativa se pauta na manifestação da Unidade Demandante – Autarquia Municipal de Saúde – AMS, por meio do Despacho Administrativo 37230 (SEI nº 20026468), considerando a publicação do Decreto Municipal nº 1.520, de 10 de dezembro de 2026, no Jornal Oficial do Município nº 5939, que declarou Situação de Emergência no âmbito da Rede Municipal de Saúde de Londrina, em decorrência do incêndio ocorrido na Central de Abastecimento Farmacêutico – CAF. A Unidade Demandante informou que o referido acontecimento ocasionou a destruição dos estoques de medicamentos, materiais médico- hospitalares e demais insumos destinados ao atendimento da população, exigindo a readequação das prioridades e dos investimentos da Autarquia Municipal de Saúde, com vistas",
-"link": "https://data.queridodiario.ok.org.br/4113700/2026-12-15/dfa82b9f137c6efc9c8ceb238d4bc378ff87b93a.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Paranhos",
-"uf": "MS",
-"data": "2026-12-15",
-"setores": [
-"Veículos e transporte"
-],
-"trecho": "nos seguintes termos: PROCESSO Nº: 219/2026 MODALIDADE/Nº: DISPENSA Nº 107/2026 OBJETO: Aquisição emergencial de óleo diesel, destinado ao abastecimento da frota de veículos, máquinas e equipamentos pertencentes ao Município de Paranhos/MS, visando atender às demandas dos serviços públ icos essenciais e às ações necessárias ao enfrentamento das consequências das fortes chuvas que atingiram o Município, em razão da situação de emergência decretada por meio do Decreto Municipal nº 161/2026. Vencedor(es): KR PETROLEO LTDA (CNPJ : 18.153.393/0001-39), pelo valor total de R$ 78.000,00 (setenta e oito mil reais). Paranhos/MS, 15 de dezembro de 2026. Heliomar Klabunde Prefeito Municipal ........................................................................................................... Conselhos Municipais Conselhos Municipais Conselho Municipal dos Direitos",
-"link": "https://data.queridodiario.ok.org.br/5006358/2026-12-15/6fd2b9737a29aa62796f0fdce926b82be907e5ae.pdf"
 },
 {
 "tipo": "Convênio ou emenda",
@@ -7977,6 +8058,38 @@
 "link": "https://data.queridodiario.ok.org.br/3507605/2026-12-15/a82db729c4db89ed13ec330b9576cf70e1ff1073.pdf"
 },
 {
+"tipo": "Emergência",
+"cidade": "Itápolis",
+"uf": "SP",
+"data": "2026-12-14",
+"setores": [
+"Saúde",
+"Educação"
+],
+"trecho": "procedimentos de atendimento à ocorrência, mobilização das equipes de emergência, organização e isolamento da área, atendimento pré-hospitalar e atuação integrada entre os participantes, proporcionando uma experiência prática de treinamento e preparação para situações reais. A participação dos alunos da Escola Valentim Gentil, na condição de voluntários representando as vítimas, contribuiu para a aproximação do cenário simulado com uma situação de emergência real, permitindo às equipes exercitarem seus protocolos de atendimento. Da mesma forma, a colaboração dos profissionais do Colégio Oswaldo Bruschi, por meio de sua equipe de enfermeiros, reforçou o componente de assistência e atendimento aos envolvidos. A ss in ad o po r 7 pe ss oa s: B R U N O M A R T IN S C O S T A , A N D R E F O N T E S H E N R IQ U E , J O A O A LV E S D E O LI V E IR",
+"link": "https://data.queridodiario.ok.org.br/3522703/2026-12-14/10714efd14d4526a49a78c6eab5817d12288e85e.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Estância",
+"uf": "SE",
+"data": "2026-12-14",
+"setores": [],
+"trecho": "Esta edição encontra-se no site oficial deste ente. CERTIFICAÇÃO DIGITAL: NUFENEQ0M0Y1QKIZQTE0RD Resumo DECRETO Nº 9.749, DE 14 DE DEZEMBRO DE 2026- Declara Situação de Emergência no âmbito do Município de Estância/SE, em face de estiagem — COBRADE 1.4.1.1.0, conforme a Portaria MDR nº 260, de 02/02/2022, e dá outras providências. Acesse o QR Code e tenha acesso a esse diário na íntegra Segunda-feira 14 de Dezembro de 2026 2 - Ano VIII - Nº 5357 Prefeitura Municipal de Estância Decretos CERTIFICAÇÃO DIGITAL: NUFENEQ0M0Y1QKIZQTE0RD Esta edição encontra-se no site oficial deste ente. ESTADO DE SERGIPE MUNICIPIO DE ESTÂNCIA GABINETE DO PREFEITO DECRETO Nº 9.749, DE 14 DE DEZEMBRO DE 2026 Declara Situação de Emergência no âmbito do Município de Estância/SE, em face de estiagem — COBRADE 1.4.1.1.0, conforme a Portaria MDR nº 260, de 02/02/2022, e dá outras providências. O PREFEITO",
+"link": "https://data.queridodiario.ok.org.br/2802106/2026-12-14/1683925a035282886fd07d0a9f657aeb0a195b45.pdf"
+},
+{
+"tipo": "Emergência",
+"cidade": "Estância",
+"uf": "SE",
+"data": "2026-12-14",
+"setores": [
+"Assistência social"
+],
+"trecho": "de Sergipe, em reunião realizada com o Município em 9/12/2026, para que fosse decretada Situação de Emergência no âmbito municipal; CONSIDERANDO o Relatório de Vistoria nº 57/2026, de 10/12/2026, do Departamento de Defesa Civil da Secretaria Municipal da Defesa Social e Cidadania, que relata a ocorrência do desastre e se manifesta favoravelmente à decretação de Situação de Emergência por Estiagem, Nível II, COBRADE 1.4.1.1.0; CONSIDERANDO, por fim, a necessidade de assegurar a prioridade do consumo humano e da dessedentação de animais em situação de escassez, nos termos do art. 1º, II, da Lei Federal nº 9.433, de 8 de janeiro de 1997, bem como o atendimento prioritário aos serviços essenciais e às populações em situação de vulnerabilidade; DECRETA: Art. 1º Fica decretada SITUAÇÃO DE EMERGÊNCIA, Nível II, no âmbito do Município de Estância/SE, em virtude do desastre classificado e",
+"link": "https://data.queridodiario.ok.org.br/2802106/2026-12-14/1683925a035282886fd07d0a9f657aeb0a195b45.pdf"
+},
+{
 "tipo": "Compra em planejamento",
 "cidade": "Guaraniaçu",
 "uf": "PR",
@@ -8238,38 +8351,6 @@
 "link": "https://data.queridodiario.ok.org.br/3170107/2026-12-14/066f39cc2e28d66d5d80ce57befcce08a588fe57.pdf"
 },
 {
-"tipo": "Emergência",
-"cidade": "Itápolis",
-"uf": "SP",
-"data": "2026-12-14",
-"setores": [
-"Saúde",
-"Educação"
-],
-"trecho": "procedimentos de atendimento à ocorrência, mobilização das equipes de emergência, organização e isolamento da área, atendimento pré-hospitalar e atuação integrada entre os participantes, proporcionando uma experiência prática de treinamento e preparação para situações reais. A participação dos alunos da Escola Valentim Gentil, na condição de voluntários representando as vítimas, contribuiu para a aproximação do cenário simulado com uma situação de emergência real, permitindo às equipes exercitarem seus protocolos de atendimento. Da mesma forma, a colaboração dos profissionais do Colégio Oswaldo Bruschi, por meio de sua equipe de enfermeiros, reforçou o componente de assistência e atendimento aos envolvidos. A ss in ad o po r 7 pe ss oa s: B R U N O M A R T IN S C O S T A , A N D R E F O N T E S H E N R IQ U E , J O A O A LV E S D E O LI V E IR",
-"link": "https://data.queridodiario.ok.org.br/3522703/2026-12-14/10714efd14d4526a49a78c6eab5817d12288e85e.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Estância",
-"uf": "SE",
-"data": "2026-12-14",
-"setores": [],
-"trecho": "Esta edição encontra-se no site oficial deste ente. CERTIFICAÇÃO DIGITAL: NUFENEQ0M0Y1QKIZQTE0RD Resumo DECRETO Nº 9.749, DE 14 DE DEZEMBRO DE 2026- Declara Situação de Emergência no âmbito do Município de Estância/SE, em face de estiagem — COBRADE 1.4.1.1.0, conforme a Portaria MDR nº 260, de 02/02/2022, e dá outras providências. Acesse o QR Code e tenha acesso a esse diário na íntegra Segunda-feira 14 de Dezembro de 2026 2 - Ano VIII - Nº 5357 Prefeitura Municipal de Estância Decretos CERTIFICAÇÃO DIGITAL: NUFENEQ0M0Y1QKIZQTE0RD Esta edição encontra-se no site oficial deste ente. ESTADO DE SERGIPE MUNICIPIO DE ESTÂNCIA GABINETE DO PREFEITO DECRETO Nº 9.749, DE 14 DE DEZEMBRO DE 2026 Declara Situação de Emergência no âmbito do Município de Estância/SE, em face de estiagem — COBRADE 1.4.1.1.0, conforme a Portaria MDR nº 260, de 02/02/2022, e dá outras providências. O PREFEITO",
-"link": "https://data.queridodiario.ok.org.br/2802106/2026-12-14/1683925a035282886fd07d0a9f657aeb0a195b45.pdf"
-},
-{
-"tipo": "Emergência",
-"cidade": "Estância",
-"uf": "SE",
-"data": "2026-12-14",
-"setores": [
-"Assistência social"
-],
-"trecho": "de Sergipe, em reunião realizada com o Município em 9/12/2026, para que fosse decretada Situação de Emergência no âmbito municipal; CONSIDERANDO o Relatório de Vistoria nº 57/2026, de 10/12/2026, do Departamento de Defesa Civil da Secretaria Municipal da Defesa Social e Cidadania, que relata a ocorrência do desastre e se manifesta favoravelmente à decretação de Situação de Emergência por Estiagem, Nível II, COBRADE 1.4.1.1.0; CONSIDERANDO, por fim, a necessidade de assegurar a prioridade do consumo humano e da dessedentação de animais em situação de escassez, nos termos do art. 1º, II, da Lei Federal nº 9.433, de 8 de janeiro de 1997, bem como o atendimento prioritário aos serviços essenciais e às populações em situação de vulnerabilidade; DECRETA: Art. 1º Fica decretada SITUAÇÃO DE EMERGÊNCIA, Nível II, no âmbito do Município de Estância/SE, em virtude do desastre classificado e",
-"link": "https://data.queridodiario.ok.org.br/2802106/2026-12-14/1683925a035282886fd07d0a9f657aeb0a195b45.pdf"
-},
-{
 "tipo": "Convênio ou emenda",
 "cidade": "Campinas",
 "uf": "SP",
@@ -8526,15 +8607,6 @@
 "link": "https://data.queridodiario.ok.org.br/3170107/2026-12-14/066f39cc2e28d66d5d80ce57befcce08a588fe57.pdf"
 },
 {
-"tipo": "Compra em planejamento",
-"cidade": "Niterói",
-"uf": "RJ",
-"data": "2026-12-12",
-"setores": [],
-"trecho": "desdobramento executivo do sistema de identidade visual e sinalização do Distrito de Inovação da Cantareira e de supervisão técnica autoral de sua implantação, Processo Administrativo nº NIT-050116/000015/2026, os seguintes servidores: Bruna Pinheiro Ferreira, matrícula 1247605-0, na qualidade de Integrante Requisitante; e Daniele Pinto Braga, matrícula 1248220-0, na qualidade de Analista Jurídica, conforme indicado no Documento de Formalização da Demanda. ART. 2º — DO GESTOR DO CONTRATO Fica designada Bruna Pinheiro Ferreira, matrícula 1247605-0, como gestora do Contrato nº 01/2026, celebrado com Wolmer Mascarenhas do Amaral Filho, a quem compete a coordenação das atividades de acompanhamento, a consolidação dos registros da fiscalização, o recebimento definitivo de cada item, a condução das alterações contratuais e o controle dos prazos de vigência, na forma do art. 18 do Decreto",
-"link": "https://data.queridodiario.ok.org.br/3303302/2026-12-12/b5f58d5ab871c8919e92417b7576fc99d182981b.pdf"
-},
-{
 "tipo": "Emergência",
 "cidade": "Cafezal do Sul",
 "uf": "PR",
@@ -8551,6 +8623,15 @@
 "setores": [],
 "trecho": "prejuízos econômicos e sociais relevantes para a população local. afetando as áreas descritas no Formulário de Informações do Desastre (FIDE) anexo ao presente Decreto; • Como conseqüência desse desastre, resultaram os danos e prejuízos constantes do descritos no formulário FIDE anexo a este Decreto; • Que o parecer da COMPDEC municipal relatando a ocorrência desse desastre é favorável à declaração de Situação de Emergência. DECRETA: Art. 1º. Fica declarada Situação de Emergência nas áreas do município contidas no Formulário de Informações de Desastre (FIDE) e demais documentos anexos a este Decreto, em virtude do desastre classificado e codificado como Tempestade Local/Convectiva - Chuvas Intensas (13214). Art. 2º. Autoriza-se a mobilização de todos os órgãos municipais para atuarem sob a coordenação da COMPDEC municipal, nas ações de resposta ao desastre e reabilitação do cenário",
 "link": "https://data.queridodiario.ok.org.br/4103479/2026-12-12/e2064c8c75205a796e9e705f67be3b50731c48a0.pdf"
+},
+{
+"tipo": "Compra em planejamento",
+"cidade": "Niterói",
+"uf": "RJ",
+"data": "2026-12-12",
+"setores": [],
+"trecho": "desdobramento executivo do sistema de identidade visual e sinalização do Distrito de Inovação da Cantareira e de supervisão técnica autoral de sua implantação, Processo Administrativo nº NIT-050116/000015/2026, os seguintes servidores: Bruna Pinheiro Ferreira, matrícula 1247605-0, na qualidade de Integrante Requisitante; e Daniele Pinto Braga, matrícula 1248220-0, na qualidade de Analista Jurídica, conforme indicado no Documento de Formalização da Demanda. ART. 2º — DO GESTOR DO CONTRATO Fica designada Bruna Pinheiro Ferreira, matrícula 1247605-0, como gestora do Contrato nº 01/2026, celebrado com Wolmer Mascarenhas do Amaral Filho, a quem compete a coordenação das atividades de acompanhamento, a consolidação dos registros da fiscalização, o recebimento definitivo de cada item, a condução das alterações contratuais e o controle dos prazos de vigência, na forma do art. 18 do Decreto",
+"link": "https://data.queridodiario.ok.org.br/3303302/2026-12-12/b5f58d5ab871c8919e92417b7576fc99d182981b.pdf"
 },
 {
 "tipo": "Compra em planejamento",
